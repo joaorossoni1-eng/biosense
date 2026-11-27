@@ -7,16 +7,18 @@
 
 O BioSense é um boneco 3D, no tablet, celular ou computador, que ajuda a criança a **contar o que sente, onde sente e quanto sente**. Ao final, o boneco mostra e fala uma frase completa, como *"Eu sinto dor na barriga. Muito."*, para a criança mostrar a um adulto.
 
-Ele trabalha a **interocepção**: a capacidade de perceber o que acontece dentro do corpo (fome, sede, dor, enjoo, frio, calor).
+Ele trabalha a **interocepção**: a capacidade de perceber o que acontece dentro do corpo (fome, frio, calor, dor, cansaço, coceira).
 
-> **Importante:** o BioSense é um **apoio à comunicação e ao ensino**. Ele **não faz diagnóstico** e não substitui a avaliação de um profissional de saúde. Diante de dor forte, persistente ou de qualquer sinal de alerta, siga os procedimentos de saúde da instituição.
+> **Importante:** o BioSense é um **apoio à comunicação e ao ensino**. **Não use para diagnóstico, triagem clínica ou avaliação de dor sem mediação profissional.** Ele não substitui a avaliação de um profissional de saúde.
+>
+> **Sensações são subjetivas:** não existe resposta certa. A criança pode escolher "Não sei", "Não quero responder" e contar mais de uma sensação. Não corrija o que ela diz sentir. Diante de dor forte, persistente ou de qualquer sinal de alerta, siga os procedimentos de saúde da instituição.
 
 ## 2. Objetivos de aprendizagem
 
 Ao usar o BioSense, espera-se que a criança:
 
 1. **Nomeie** partes do corpo: cabeça, garganta, peito, barriga, braços, mãos, pernas e pés.
-2. **Reconheça e nomeie** seis sensações do corpo: dor, fome, sede, enjoo, frio e calor.
+2. **Reconheça e nomeie** seis sensações do corpo: fome, frio, calor, dor, cansaço e coceira.
 3. **Gradue** a intensidade de uma sensação em três níveis: pouco, médio e muito.
 4. **Comunique** uma sensação a um adulto, com apoio visual e de voz.
 5. **Compreenda**, de forma simples, por que o corpo produz cada sensação (modo Descobrir).
@@ -38,7 +40,7 @@ Ao usar o BioSense, espera-se que a criança:
 | Momento | Tempo | O que fazer |
 |---|---|---|
 | **1. Apresentar** | 2 min | Mostre o boneco. Deixe a criança escolher menino ou menina e girar o boneco livremente |
-| **2. Explorar o corpo** | 3 min | No passo "Onde?", toque em partes do boneco e nomeie juntos: "Essa é a barriga" |
+| **2. Explorar o corpo** | 3 min | Escolha o boneco e o tom de pele com a criança. No passo "Onde?", toque em partes do boneco e nomeie juntos: "Essa é a barriga" |
 | **3. Praticar com exemplos** | 5 min | Use situações do dia: "Antes do lanche, o que a gente sente? Onde? Quanto?" e façam o fluxo completo |
 | **4. Contar de verdade** | 3 min | Pergunte: "E agora, você está sentindo alguma coisa?" Aceite qualquer resposta, inclusive "nada" |
 | **5. Descobrir** | 2 min | Se houver interesse, abra "Saber mais" sobre a sensação escolhida |
@@ -46,9 +48,10 @@ Ao usar o BioSense, espera-se que a criança:
 ### Sugestões de atividades
 
 - **Rotina de chegada:** a criança usa o BioSense ao chegar e mostra a frase ao professor.
-- **Antes e depois:** antes e depois do lanche ou do recreio, comparar o que mudou (fome, sede, calor).
+- **Antes e depois:** antes e depois do lanche ou do recreio, comparar o que mudou (fome, cansaço, calor).
 - **Histórias:** ler uma história curta e perguntar o que o personagem sentiu, onde e quanto.
-- **Prancha física:** imprimir a tela-resumo e usar como cartão de comunicação fora do tablet.
+- **Prancha física:** usar "Imprimir o cartão" e levar o cartão para fora do tablet.
+- **Mais de uma coisa:** se a criança sente mais de uma sensação, use "Contar mais uma sensação"; o cartão junta todas.
 - **Em grupo:** projetar o app e deixar cada criança escolher uma sensação para a turma descobrir.
 
 ## 5. Adaptações
@@ -59,8 +62,8 @@ Ao usar o BioSense, espera-se que a criança:
 | Sensibilidade a movimento | Toque no botão de movimento (onda) para parar a "respiração" do boneco e as transições |
 | Dificuldade motora fina | Use os botões grandes do painel em vez de tocar no boneco |
 | Uso com teclado ou acionador | Navegue com Tab e escolha com Enter |
-| Criança não verbal | A tela-resumo funciona como cartão de comunicação: ela mostra a tela ao adulto |
-| Crianças que não se reconhecem no boneco | Troque entre menino e menina. Outras aparências estão previstas após a escuta da instituição |
+| Criança não verbal | O cartão final funciona como cartão de comunicação: ela mostra a tela ou o cartão impresso ao adulto |
+| Crianças que não se reconhecem no boneco | Troque entre menino e menina e entre os 4 tons de pele. Outras aparências podem ser incluídas após a escuta da instituição |
 | Fadiga ou frustração | Encerre a sessão. Não há pontuação, tempo nem erro: é possível voltar outro dia |
 
 ## 6. O que observar

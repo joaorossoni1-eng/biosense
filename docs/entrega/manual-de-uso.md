@@ -29,7 +29,7 @@ Depois de instalado e aberto uma vez com internet, o BioSense abre pelo ícone m
 ┌───────────────────────────────────────────────────────────┐
 │ BioSense      [Contar | Descobrir]     🔊   〰   ⓘ        │  ← topo
 ├──────────────────────────────┬────────────────────────────┤
-│ [Menino | Menina]            │  ① Onde? ② O quê? ③ Quanto?│  ← progresso
+│ [Menino | Menina] ● ● ● ●    │ ① O que sinto? ② Onde? ③ Quanto?│
 │                              │                            │
 │        boneco 3D             │   pergunta + botões        │
 │   (toque para escolher,      │                            │
@@ -49,6 +49,7 @@ No celular, o boneco fica em cima e os botões embaixo.
 | 〰 **Movimento** | Topo | Liga ou para animações (respiração do boneco, transições) |
 | ⓘ **Informações** | Topo | Orientações para adultos |
 | **Menino / Menina** | Canto do boneco | Troca o boneco |
+| **Tons de pele** (4 bolinhas) | Abaixo de Menino/Menina | Muda o tom de pele do boneco |
 | ↺ ↻ **Girar** | Embaixo do boneco | Gira o boneco 90°. Também dá para arrastar com o dedo ou o mouse |
 | 🔊 **Ouvir de novo** | Ao lado de cada pergunta | Repete a fala |
 | **Voltar / Continuar** | Embaixo do painel | Anda entre as etapas. "Continuar" só acende depois de uma escolha |
@@ -59,10 +60,12 @@ As escolhas de som, movimento e boneco ficam salvas no aparelho.
 
 ## 5. Passo a passo
 
-1. **Onde?** Toque numa parte do boneco ou num dos 9 botões (inclui "Corpo todo"). A parte acende devagar.
-2. **O quê?** Escolha uma das 6 sensações.
+1. **O que sinto?** Escolha uma das 6 sensações: fome, frio, calor, dor, cansaço ou coceira.
+2. **Onde?** Toque numa parte do boneco ou num dos 9 botões (inclui "Corpo todo"). A parte acende devagar.
 3. **Quanto?** Escolha pouco (●○○), médio (●●○) ou muito (●●●). A parte do boneco muda para a cor do nível.
-4. **Resumo:** aparece e é falada a frase completa. Opções: ouvir de novo, saber mais, contar outra coisa ou trocar a resposta.
+4. **Cartão final:** aparece e é falada a frase completa. Opções: ouvir de novo, **contar mais uma sensação** (até 4 no mesmo cartão), **imprimir o cartão**, começar de novo, trocar a última resposta ou saber mais.
+
+Em **todas as etapas** há **"Não sei"** e **"Não quero responder"**. Nenhuma resposta é obrigatória e não existe resposta certa.
 
 ## 6. Solução de problemas
 
@@ -74,7 +77,8 @@ As escolhas de som, movimento e boneco ficam salvas no aparelho.
 | **Não funciona sem internet** | Abra o app uma vez com internet e espere carregar por completo. Depois feche e teste offline |
 | **O toque no boneco escolhe a parte errada** | Gire o boneco para deixar a parte de frente, ou use os botões do painel |
 | **Ficou lento** | Toque no botão 〰 para parar o movimento. Feche outras abas |
-| **Quero recomeçar** | No resumo, toque em "Contar outra coisa", ou atualize a página |
+| **Quero recomeçar** | No cartão, toque em "Começar de novo", ou atualize a página |
+| **Imprimir o cartão** | No cartão, "Imprimir o cartão". No celular, escolha "Salvar como PDF" para guardar |
 
 ## 7. Privacidade
 

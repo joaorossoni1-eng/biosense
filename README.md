@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="#protótipo-v1-checkpoint-2">Protótipo</a> ·
+  <a href="#produto-v2">Produto</a> ·
   <a href="#como-executar">Como executar</a> ·
   <a href="#1-descrição-do-problema">Problema</a> ·
   <a href="#2-proposta-de-solução-tecnológica">Solução</a> ·
@@ -30,72 +30,89 @@
 | Etapa | Período | Situação |
 |---|---|---|
 | Checkpoint 1 — Ideação | 19/10 a 23/10 | ✅ Entregue |
-| **Checkpoint 2 — Protótipo V1** | 09/11 a 13/11 | ✅ Protótipo funcional neste repositório |
-| BioDesign Day / Apresentação final | 07/12 e 08/12 | ⏳ V2 após testes e feedback |
+| Checkpoint 2 — Protótipo V1 | 09/11 a 13/11 | ✅ Entregue |
+| **Redesign e V2** | 23/11 a 27/11 | ✅ V2 ajustada ao guia do Grupo 5 + entrega mínima do grupo |
+| Visita à instituição | 28/11 a 04/12 | ⏳ Validar pictogramas, linguagem e escala com os profissionais |
+| BioDesign Day / Apresentação final | 07/12 e 08/12 | ⏳ |
 
 ---
 
-## Protótipo V1 (Checkpoint 2)
+## Produto (V2)
 
-O BioSense V1 é uma aplicação web em 3D que **executa o fluxo principal de ponta a ponta**: a criança toca no boneco, escolhe a sensação e a intensidade, e o app mostra e fala a frase completa.
+O BioSense é uma aplicação web em 3D. A criança escolhe o boneco e conta o que sente em **três passos, sempre na mesma ordem**. No fim, o app mostra e fala um **cartão visual** para ela mostrar a um adulto.
 
-| Fluxo principal | |
+| Etapa | O que acontece |
 |---|---|
-| **Escolha do boneco** | **Menino ou menina**, para a criança se reconhecer. A escolha fica salva no aparelho |
-| **1. Onde?** | Toque direto no boneco 3D (detecção por *raycasting*) ou nos 9 botões com mini-boneco. A região acende devagar, sem flash, e o nome é falado |
-| **2. O quê?** | 6 sensações com pictograma + nome + voz: dor, fome, sede, enjoo, frio, calor |
-| **3. Quanto?** | 3 níveis com **cor + número de bolinhas + altura da barra + voz**. O boneco já pinta a região na cor do nível |
-| **Resumo** | "Eu sinto dor na barriga. Muito." em texto grande e em voz, com a região pulsando devagar no boneco. Botões: ouvir de novo, saber mais, contar outra coisa, trocar a resposta |
-| **Modo Descobrir** | Explicação curta de cada sensação, em texto e voz, com as partes do corpo envolvidas destacadas no boneco |
+| **Aparência** | Menino ou menina e **4 tons de pele**, para a criança se reconhecer. Fica salvo no aparelho |
+| **1. O que sinto?** | 6 sensações com pictograma, nome e voz: **fome, frio, calor, dor, cansaço, coceira** |
+| **2. Onde?** | Toque direto no boneco 3D (*raycasting*) ou em 8 regiões + "corpo todo". A região acende devagar |
+| **3. Quanto?** | Pouco ●○○ · médio ●●○ · muito ●●● — cor, bolinhas, altura de barra e voz. O boneco pinta a região na cor do nível |
+| **Em todas as etapas** | **"Não sei"** e **"Não quero responder"**. Não existe resposta certa |
+| **Cartão final** | Uma linha por sensação: dá para **contar mais de uma** (até 4), cada região colorida no seu nível. Ouvir de novo, **imprimir**, trocar a última resposta, começar de novo |
+| **Modo Descobrir** | "Como o corpo sente?" (pele, nervos e cérebro) + uma explicação por sensação, sem reduzir tudo a um único mecanismo |
+
+> **O BioSense não é ferramenta de diagnóstico, triagem clínica ou avaliação de dor.** É um apoio à comunicação, sempre com mediação de um adulto.
 
 ### Prints
 
-| Onde? | O quê? | Quanto? |
+| 1. O que sinto? | 2. Onde? | 3. Quanto? |
 |---|---|---|
-| <img src="docs/prints/02-onde-barriga.png" alt="Etapa Onde: barriga selecionada no boneco e no botão" width="300"> | <img src="docs/prints/03-oque.png" alt="Etapa O quê: dor selecionada" width="300"> | <img src="docs/prints/04-quanto.png" alt="Etapa Quanto: muito selecionado, barriga em coral" width="300"> |
+| <img src="docs/prints/v2-01-oque.png" alt="Etapa O que sinto: seis sensações, Não sei e Não quero responder" width="300"> | <img src="docs/prints/v2-02-onde.png" alt="Etapa Onde: braços selecionados" width="300"> | <img src="docs/prints/v2-03-quanto.png" alt="Etapa Quanto: médio selecionado" width="300"> |
 
-| Resumo (menino) | Resumo (menina) | Descobrir |
+| Cartão com 3 sensações | Não quero responder | Descobrir (menina, tom 4) |
 |---|---|---|
-| <img src="docs/prints/05-resumo.png" alt="Resumo com o menino: Eu sinto dor na barriga. Muito." width="300"> | <img src="docs/prints/09-menina-resumo.png" alt="Resumo com a menina: Eu sinto dor na cabeça. Médio." width="300"> | <img src="docs/prints/06-descobrir.png" alt="Modo Descobrir: por que a gente sente dor" width="300"> |
+| <img src="docs/prints/v2-04-cartao.png" alt="Cartão: coceira nos braços médio, dor na barriga muito, e alguma coisa sem saber o quê" width="300"> | <img src="docs/prints/v2-06-nao-quero.png" alt="Tela Tudo bem, você não precisa responder agora" width="300"> | <img src="docs/prints/v2-08-descobrir-cansaco.png" alt="Modo Descobrir: de onde vem o cansaço" width="300"> |
 
-| Celular |
-|---|
- <img src="docs/prints/07-celular-resumo.png" alt="Resumo no celular: Eu sinto sede na garganta. Médio." width="140"> <img src="docs/prints/08-celular-onde.png" alt="Etapa Onde no celular" width="140"> |
-
-### Acessibilidade implementada
-
-| Diretriz | No protótipo |
+| Cartão impresso | Celular |
 |---|---|
-| Previsibilidade | Sempre 3 etapas na mesma ordem, indicador de progresso fixo, botões Voltar/Continuar sempre no mesmo lugar |
-| Carga sensorial controlada | Transições de cor lentas, sem flash; botão para **desligar o som** e botão para **parar o movimento**; respeita a configuração "reduzir movimento" do aparelho; fundo Areia |
-| Comunicação múltipla | Toda escolha tem pictograma + texto + voz; botão "ouvir de novo" em todas as telas |
-| Sem pressão | Sem tempo, pontuação ou erro: qualquer resposta pode ser trocada |
-| Autonomia e acesso | Alvos de toque de 56 px; funciona por toque, mouse e **teclado** (Tab/Enter); leitor de tela recebe avisos de cada escolha |
-| Privacidade | Sem login, sem anúncios, sem chat, nada enviado para a internet. Só as preferências de som e movimento ficam salvas no próprio aparelho |
-| Offline | PWA: depois do primeiro acesso, funciona sem internet e pode ser instalado na tela inicial do tablet |
+| <img src="docs/prints/v2-05-impressao.png" alt="Versão para impressão do cartão" width="300"> | <img src="docs/prints/v2-09-celular.png" alt="Tela inicial no celular" width="140"> |
 
-### O que é provisório nesta versão
+### Acessibilidade
 
-| Item | Na V1 | Na V2 |
+Checklist completo: [`docs/grupo5/checklist-acessibilidade.md`](docs/grupo5/checklist-acessibilidade.md).
+
+| Diretriz | No produto |
+|---|---|
+| Previsibilidade | 3 etapas fixas, progresso 1-2-3, Voltar/Continuar sempre no mesmo lugar |
+| Carga sensorial | Transições lentas, sem flash; **som** e **movimento** desligáveis; respeita "reduzir movimento"; fundo Areia |
+| Comunicação múltipla | Pictograma + texto + voz; "ouvir de novo" em toda tela |
+| Sem pressão | Sem tempo, pontuação ou erro; "não sei" e "não quero responder" sempre disponíveis |
+| Autonomia | Alvos de toque grandes; toque, mouse e teclado; boneco selecionável |
+| Privacidade | Sem login, anúncios, chat ou coleta. As respostas somem ao fechar a página |
+| Offline | PWA instalável |
+
+### O que ainda é provisório
+
+| Item | Hoje | Próximo passo |
 |---|---|---|
-| Bonecos 3D | Menino (camiseta, bermuda e tênis) e menina (cabelo comprido com laço, camiseta e saia), montados em formas 3D no código. Olhos e cabelo não mudam de cor; só pele e roupa da região tocada | Modelos do Blender da equipe MA3D, carregados de `public/modelos/boneco-menino.glb` e `boneco-menina.glb` ([como exportar](docs/modelo-blender.md)) |
-| Voz | Voz sintetizada do navegador em pt-BR | Narração gravada pela equipe (o código já toca o arquivo indicado no JSON, se existir) |
-| Pictogramas | Desenhos próprios simples | Avaliar troca por ARASAAC após escuta da instituição parceira |
-| Textos do Descobrir | Rascunho, marcado como "em revisão científica" | Textos validados pela curadoria e pela Prof.ª Raphaela |
-
-O protótipo **não usa dados mockados de usuários**: não há banco de dados nem coleta. O "dado" do app é o conteúdo em `public/conteudo/*.json`.
+| Bonecos 3D | Gerados em código (menino e menina, 4 tons de pele) | Modelos do Blender ([como exportar](docs/modelo-blender.md)) |
+| Voz | Voz do aparelho em pt-BR | Narração gravada (o app já toca arquivos indicados no JSON) |
+| Textos do Descobrir | Marcados "em revisão científica" | Revisão da Prof.ª Raphaela |
+| Pictogramas e escala | Criação própria | Validar com os profissionais da instituição |
 
 ---
+
+## Entrega mínima do Grupo 5
+
+| Item exigido | Documento |
+|---|---|
+| Ficha científica (1–2 páginas) | [`docs/grupo5/ficha-cientifica.md`](docs/grupo5/ficha-cientifica.md) |
+| Roteiro / storyboard das telas | [`docs/grupo5/storyboard.md`](docs/grupo5/storyboard.md) |
+| Glossário | [`docs/grupo5/glossario.md`](docs/grupo5/glossario.md) |
+| Textos e falas finais | [`docs/grupo5/textos-e-falas.md`](docs/grupo5/textos-e-falas.md) |
+| Referências | [`docs/grupo5/referencias.md`](docs/grupo5/referencias.md) |
+| Lista de elementos 3D | [`docs/grupo5/elementos-3d.md`](docs/grupo5/elementos-3d.md) |
+| Checklist de acessibilidade | [`docs/grupo5/checklist-acessibilidade.md`](docs/grupo5/checklist-acessibilidade.md) |
 
 ## Pacote de entrega (BioDesign Inclusivo)
 
 | # | Item exigido | Documento | Situação |
 |---|---|---|---|
-| 1 | Produto publicado + versão offline | [App no ar](https://joaorossoni1-eng.github.io/biosense/) (PWA instalável) | ✅ V1 |
-| 2 | Guia pedagógico | [`docs/entrega/guia-pedagogico.md`](docs/entrega/guia-pedagogico.md) | 📝 Rascunho, ajustar após a escuta da instituição |
+| 1 | Produto publicado + versão offline | [App no ar](https://joaorossoni1-eng.github.io/biosense/) (PWA instalável) | ✅ V2 |
+| 2 | Guia pedagógico | [`docs/entrega/guia-pedagogico.md`](docs/entrega/guia-pedagogico.md) | 📝 Ajustar após a visita |
 | 3 | Manual de uso | [`docs/entrega/manual-de-uso.md`](docs/entrega/manual-de-uso.md) | ✅ |
 | 4 | Ficha técnica (créditos e licenças) | [`docs/entrega/ficha-tecnica.md`](docs/entrega/ficha-tecnica.md) | 📝 Faltam RAs e licença do projeto |
-| 5 | Registro da evolução V1 → V2 | [`docs/entrega/registro-evolucao.md`](docs/entrega/registro-evolucao.md) | 📝 Decisões da V1 registradas; V2 após os testes |
+| 5 | Registro da evolução V1 → V2 | [`docs/entrega/registro-evolucao.md`](docs/entrega/registro-evolucao.md) | ✅ V2 registrada; falta feedback externo |
 
 **Testes e validação:** [roteiro dos testes cruzados](docs/testes/roteiro-testes-cruzados.md) · [relatório de testes](docs/testes/relatorio-de-testes.md)
 **Apresentação final:** [roteiro do pitch de 5 min e do vídeo final](docs/apresentacao/pitch-5min.md)
@@ -148,7 +165,7 @@ Abra o endereço que aparecer no terminal (normalmente `http://localhost:5173`).
 
 ### O problema
 
-**Interocepção** é a capacidade de perceber o que acontece dentro do próprio corpo: fome, sede, dor, enjoo, frio, calor. É ela que permite à criança perceber que algo não vai bem e pedir ajuda.
+**Interocepção** é a capacidade de perceber o que acontece dentro do próprio corpo: fome, sede, dor, cansaço, frio, calor. É ela que permite à criança perceber que algo não vai bem e pedir ajuda.
 
 Para muitas crianças com Transtorno do Espectro Autista (TEA), deficiência intelectual ou dificuldades de linguagem, **perceber** uma sensação e **comunicá-la** são dois desafios distintos:
 
@@ -223,7 +240,7 @@ Além do modo **Contar** (comunicação), o produto terá um modo **Descobrir** 
 
 | Item | MVP |
 |---|---|
-| **6 sensações** | dor · fome · sede · enjoo · frio · calor |
+| **6 sensações** | fome · frio · calor · dor · cansaço · coceira (V2, seguindo o guia do Grupo 5; na V1 eram sede e enjoo no lugar de cansaço e coceira) |
 | **8 regiões do corpo** | cabeça · garganta · peito · barriga · braços · mãos · pernas · pés |
 | **Escala de 3 níveis** | pouco · médio · muito, codificada **ao mesmo tempo** por cor, número de bolinhas (●○○ / ●●○ / ●●●), tamanho e áudio, para não depender só da cor |
 | **Saída** | tela-resumo com frase em texto + áudio, para mostrar ao adulto |
@@ -261,7 +278,7 @@ Além do modo **Contar** (comunicação), o produto terá um modo **Descobrir** 
 - **Sem backend:** sem servidor, banco de dados ou login. Isso reduz o risco técnico e atende à diretriz de privacidade.
 - **Divisão clara:** MA3D cuida do boneco, das animações e da integração; Processos Biológicos cuida do conteúdo, da linguagem, do glossário e da validação. Os dois lados se encontram nos arquivos JSON.
 - **Plano por checkpoint:**
-  - **Checkpoint 2 (V1):** boneco com as 8 regiões clicáveis, fluxo completo onde → o quê → quanto → resumo, com áudio.
+  - **Checkpoint 2 (V1):** boneco com as 8 regiões clicáveis, fluxo completo com áudio (na V2: o que sinto → onde → quanto → cartão).
   - **V2:** ajustes dos testes, modo Descobrir completo, versão offline (PWA) e guia pedagógico.
 
 ---
@@ -308,7 +325,7 @@ Ambas são gratuitas (SIL Open Font License) e funcionam offline. Regras: frases
 
 ## 4. Pitch inicial
 
-> Quando uma criança autista ou com dificuldade de linguagem sente dor, fome ou enjoo, nem sempre ela consegue perceber isso com clareza, e mais difícil ainda é dizer *onde* e *quanto*. No Brasil, são 2,4 milhões de pessoas com diagnóstico de autismo, cerca de 1,1 milhão delas até 14 anos, e mais de 918 mil estudantes com TEA nas escolas. O **BioSense** é um boneco 3D que a criança gira e toca para contar o que sente em três passos simples: **onde**, **o quê** e **quanto**. No fim, o boneco "fala" a frase completa para o adulto. Ao mesmo tempo, a criança aprende sobre o próprio corpo com explicações revisadas cientificamente. Gratuito, sem login, sem coleta de dados e funcionando até sem internet, o BioSense será doado à instituição parceira e transforma uma pergunta difícil — *"o que você está sentindo?"* — em uma conversa possível.
+> Quando uma criança autista ou com dificuldade de linguagem sente dor, fome ou coceira, nem sempre ela consegue perceber isso com clareza, e mais difícil ainda é dizer *onde* e *quanto*. No Brasil, são 2,4 milhões de pessoas com diagnóstico de autismo, cerca de 1,1 milhão delas até 14 anos, e mais de 918 mil estudantes com TEA nas escolas. O **BioSense** é um boneco 3D que a criança gira e toca para contar o que sente em três passos simples: **onde**, **o quê** e **quanto**. No fim, o boneco "fala" a frase completa para o adulto. Ao mesmo tempo, a criança aprende sobre o próprio corpo com explicações revisadas cientificamente. Gratuito, sem login, sem coleta de dados e funcionando até sem internet, o BioSense será doado à instituição parceira e transforma uma pergunta difícil — *"o que você está sentindo?"* — em uma conversa possível.
 
 ### Diferencial perante as opções existentes
 
@@ -348,7 +365,7 @@ biosense/
 ├── index.html                   ← página do app
 ├── src/
 │   ├── js/
-│   │   ├── main.js              ← fluxo onde → o quê → quanto → resumo e modo Descobrir
+│   │   ├── main.js              ← fluxo o que sinto → onde → quanto → cartão e modo Descobrir
 │   │   ├── boneco.js            ← cena 3D, boneco, regiões tocáveis, carregamento do GLB
 │   │   ├── voz.js               ← áudio: arquivo gravado ou voz do navegador
 │   │   └── icones.js            ← pictogramas, bolinhas da escala e mini-boneco
@@ -362,12 +379,12 @@ biosense/
 │   └── sw.js                    ← modo offline
 ├── assets/identidade/           ← logo, símbolo e paleta
 ├── docs/
+│   ├── grupo5/                  ← ficha científica, storyboard, glossário, falas, referências, 3D, acessibilidade
 │   ├── entrega/                 ← guia pedagógico, manual, ficha técnica, registro da evolução
 │   ├── testes/                  ← roteiro e relatório dos testes cruzados
 │   ├── apresentacao/            ← roteiro do pitch e do vídeo final
 │   ├── prints/                  ← capturas do protótipo
 │   ├── identidade-visual.md     ← guia da marca
-│   ├── conteudo-mvp.md          ← conteúdo para curadoria científica
 │   ├── modelo-blender.md        ← como exportar o boneco do Blender
 │   ├── roteiro-video.md         ← roteiro do vídeo de demonstração
 │   └── como-contribuir.md       ← fluxo de commits da equipe

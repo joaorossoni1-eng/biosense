@@ -4,7 +4,7 @@
 |---|---|
 | **Produto** | BioSense: O que eu sinto? — sentidos e interocepção |
 | **Tipo** | Aplicação web 3D instalável (PWA), com uso offline |
-| **Versão** | V1 (Checkpoint 2) · V2 prevista para 27/11/2026 |
+| **Versão** | V2 (27/11/2026), ajustada ao guia do Grupo 5 |
 | **Endereço** | https://joaorossoni1-eng.github.io/biosense/ |
 | **Código-fonte** | https://github.com/joaorossoni1-eng/biosense |
 | **Programa** | BioDesign Inclusivo · Compartilhe Docência Level Up · FMU Tech Inovação 2026.2 |

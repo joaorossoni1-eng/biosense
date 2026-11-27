@@ -18,6 +18,9 @@ const ESTILOS = {
   menina: { ...COMUM, cabelo: '#5A3626', camiseta: '#F3CADB', manga: '#EBB5CB', baixo: '#3D5A99', laco: '#E68FB3' }
 };
 export const TIPOS = Object.keys(ESTILOS);
+// tons de pele (do mais claro ao mais escuro), fora das cores da escala
+export const PELES = ['#F3D2B5', '#E2AE85', '#B97D52', '#7A4B30'];
+const CABELO_ESCURO = '#2B1D16';
 
 export const REGIOES = [
   'regiao_cabeca', 'regiao_garganta', 'regiao_peito', 'regiao_barriga',
@@ -31,8 +34,11 @@ const lathe = (pts, seg = 56) => new THREE.LatheGeometry(pts.map(([r, y]) => new
 
 // ---------- boneco provisório: menino ou menina, simples e amigável ----------
 // Detalhes "fixos" (olhos, cabelo, boca, bochechas) não mudam de cor ao selecionar.
-function criarBonecoProvisorio(tipo = 'menino') {
-  const COR = ESTILOS[tipo] || ESTILOS.menino;
+function criarBonecoProvisorio(tipo = 'menino', pele = 1) {
+  const base = ESTILOS[tipo] || ESTILOS.menino;
+  const tom = PELES[pele] || PELES[1];
+  const escura = pele >= 2;
+  const COR = { ...base, pele: tom, cabelo: escura ? CABELO_ESCURO : base.cabelo, bochecha: escura ? '#B5605A' : base.bochecha };
   const menina = tipo === 'menina';
   const boneco = new THREE.Group();
   const grupos = {};
@@ -170,8 +176,9 @@ function criarBonecoProvisorio(tipo = 'menino') {
 
 // ---------- cena ----------
 export class Boneco {
-  constructor(container, { aoSelecionar, aoPassar, tipo = 'menino' } = {}) {
+  constructor(container, { aoSelecionar, aoPassar, tipo = 'menino', pele = 1 } = {}) {
     this.tipo = TIPOS.includes(tipo) ? tipo : 'menino';
+    this.pele = PELES[pele] ? pele : 1;
     this.glbs = {};             // cache dos modelos do Blender por tipo
     this.container = container;
     this.aoSelecionar = aoSelecionar;
@@ -223,7 +230,7 @@ export class Boneco {
 
     this.raiz = new THREE.Group();
     this.scene.add(this.raiz);
-    this.usarModelo(criarBonecoProvisorio(this.tipo));
+    this.usarModelo(criarBonecoProvisorio(this.tipo, this.pele));
     this.tentarCarregarGLB(this.tipo);
 
     this.ligarEventos();
@@ -263,11 +270,33 @@ export class Boneco {
   trocarTipo(tipo) {
     if (!TIPOS.includes(tipo) || tipo === this.tipo) return;
     this.tipo = tipo;
+    this.reconstruir();
+    if (!this.glbs[tipo]) this.tentarCarregarGLB(tipo);
+  }
+
+  // tom de pele (índice em PELES). No modelo do Blender, vale para materiais chamados "pele".
+  trocarPele(i) {
+    if (!PELES[i] || i === this.pele) return;
+    this.pele = i;
+    this.reconstruir();
+  }
+
+  reconstruir() {
     const giro = this.raiz.rotation.y;
-    this.usarModelo(this.glbs[tipo] || criarBonecoProvisorio(tipo));
+    const glb = this.glbs[this.tipo];
+    if (glb) this.aplicarPeleGLB(glb);
+    this.usarModelo(glb || criarBonecoProvisorio(this.tipo, this.pele));
     this.raiz.rotation.y = giro;
     this.atualizarCores();
-    if (!this.glbs[tipo]) this.tentarCarregarGLB(tipo);
+  }
+
+  aplicarPeleGLB(obj) {
+    obj.traverse((o) => {
+      if (o.isMesh && /pele|skin/i.test(o.material?.name || '') && o.material.userData.base) {
+        o.material.userData.base.set(PELES[this.pele]);
+        o.material.color.set(PELES[this.pele]);
+      }
+    });
   }
 
   // procura public/modelos/boneco-menino.glb ou boneco-menina.glb (feitos no Blender)
@@ -294,6 +323,7 @@ export class Boneco {
       if (this.tipo === tipo) {
         const giro = this.raiz.rotation.y;
         this.usarModelo(embrulho);
+        this.aplicarPeleGLB(embrulho);
         this.raiz.rotation.y = giro;
         this.atualizarCores();
       }
@@ -346,19 +376,24 @@ export class Boneco {
     el.addEventListener('pointerleave', () => { this.hover = null; this.atualizarCores(); });
   }
 
-  // estado = { selecao: [regioes], cor: '#hex' | null, pulso: bool }
-  mostrar({ regioes = [], cor = null, pulso = false } = {}) {
-    this.estado = { regioes: regioes.includes('corpo_todo') ? [...this.mapa.keys()] : regioes, cor, pulso };
+  // mostrar({ regioes, cor, pulso }) ou mostrar({ cores: { regiao: '#hex' }, pulso })
+  // "corpo_todo" acende todas as regiões.
+  mostrar({ regioes = [], cor = null, cores = null, pulso = false } = {}) {
+    const mapa = {};
+    const todas = [...this.mapa.keys()];
+    const add = (r, c) => { (r === 'corpo_todo' ? todas : [r]).forEach((x) => { mapa[x] = c; }); };
+    if (cores) Object.entries(cores).forEach(([r, c]) => add(r, c));
+    else regioes.forEach((r) => add(r, cor));
+    this.estado = { cores: mapa, regioes: Object.keys(mapa), pulso };
     this.atualizarCores();
   }
 
   atualizarCores() {
-    const sel = this.estado?.regioes || [];
-    const cor = this.estado?.cor ? new THREE.Color(this.estado.cor) : COR_SELECAO;
+    const cores = this.estado?.cores || {};
     for (const [reg, mats] of this.mapa) {
       for (const m of mats) {
         const base = m.userData.base;
-        if (sel.includes(reg)) m.userData.alvo.copy(cor);
+        if (reg in cores) m.userData.alvo.copy(cores[reg] ? new THREE.Color(cores[reg]) : COR_SELECAO);
         else if (this.hover === reg) m.userData.alvo.copy(base).lerp(BRANCO, 0.3);
         else m.userData.alvo.copy(base);
       }

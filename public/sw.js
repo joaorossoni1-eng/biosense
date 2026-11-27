@@ -1,6 +1,6 @@
 // Service worker do BioSense: guarda os arquivos do app para funcionar sem internet.
 // Não guarda nenhum dado de uso — só os arquivos do próprio app.
-const CACHE = 'biosense-v2';
+const CACHE = 'biosense-v3';
 const BASICOS = ['./', './index.html', './manifest.webmanifest',
   './conteudo/sensacoes.json', './conteudo/regioes.json', './conteudo/escala.json',
   './icones/biosense-simbolo.svg', './icones/icone-192.png'];

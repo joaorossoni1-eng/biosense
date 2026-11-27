@@ -1,19 +1,11 @@
 {
-  "_sobre": "Conteúdo editável pela equipe de Processos Biológicos. Textos do modo Descobrir ainda em revisão pela curadoria científica.",
+  "_sobre": "Conteúdo editável pela equipe de Biomedicina/Processos Biológicos. Textos do modo Descobrir aguardam revisão da Prof.ª Raphaela (campo revisado). Regra: não reduzir todas as sensações a um único mecanismo; sensações são subjetivas.",
+  "introducao": {
+    "titulo": "Como o corpo sente?",
+    "texto": "O corpo tem muitos jeitos de sentir. Algumas sensações começam na pele, como frio, calor e coceira. Outras começam dentro do corpo, como fome e cansaço. Os nervos levam recados pelo corpo, e o cérebro junta esses recados e ajuda a gente a perceber o que sente. Cada pessoa sente do seu jeito.",
+    "revisado": false
+  },
   "sensacoes": [
-    {
-      "id": "dor",
-      "nome": "Dor",
-      "frase": "Eu sinto dor",
-      "icone": "dor",
-      "audio": null,
-      "descobrir": {
-        "titulo": "Por que a gente sente dor?",
-        "texto": "A dor é um aviso. Os nervos levam uma mensagem até o cérebro: aqui tem algo que precisa de cuidado. Quando você conta onde dói, um adulto pode ajudar.",
-        "regioes": ["regiao_cabeca", "regiao_barriga", "regiao_pernas"],
-        "revisado": false
-      }
-    },
     {
       "id": "fome",
       "nome": "Fome",
@@ -22,33 +14,7 @@
       "audio": null,
       "descobrir": {
         "titulo": "Por que a gente sente fome?",
-        "texto": "O corpo usa a comida como energia. Quando a energia está acabando e a barriga está vazia, o cérebro avisa: é hora de comer.",
-        "regioes": ["regiao_barriga"],
-        "revisado": false
-      }
-    },
-    {
-      "id": "sede",
-      "nome": "Sede",
-      "frase": "Eu sinto sede",
-      "icone": "sede",
-      "audio": null,
-      "descobrir": {
-        "titulo": "Por que a gente sente sede?",
-        "texto": "O corpo precisa de água para funcionar. Quando falta água, a boca e a garganta ficam secas. É o corpo pedindo para beber.",
-        "regioes": ["regiao_garganta"],
-        "revisado": false
-      }
-    },
-    {
-      "id": "enjoo",
-      "nome": "Enjoo",
-      "frase": "Eu sinto enjoo",
-      "icone": "enjoo",
-      "audio": null,
-      "descobrir": {
-        "titulo": "O que é enjoo?",
-        "texto": "Enjoo é quando a barriga fica estranha, como se quisesse devolver a comida. Pode acontecer no carro, quando a gente está doente ou muito cansado.",
+        "texto": "O corpo usa a comida como energia. Quando a energia vai acabando, a barriga e o sangue mandam recados para o cérebro. O cérebro junta esses recados e avisa: está na hora de comer.",
         "regioes": ["regiao_barriga", "regiao_cabeca"],
         "revisado": false
       }
@@ -60,8 +26,8 @@
       "icone": "frio",
       "audio": null,
       "descobrir": {
-        "titulo": "O que o corpo faz com frio?",
-        "texto": "Com frio, o corpo treme. Tremer faz os músculos produzirem calor. A pele também fica arrepiada.",
+        "titulo": "Como a gente sente frio?",
+        "texto": "A pele tem pequenos sensores de temperatura. Quando está frio, eles mandam recado pelos nervos até o cérebro. Aí o corpo treme para produzir calor e a pele fica arrepiada.",
         "regioes": ["regiao_bracos", "regiao_maos", "regiao_pes"],
         "revisado": false
       }
@@ -74,10 +40,53 @@
       "audio": null,
       "descobrir": {
         "titulo": "O que o corpo faz com calor?",
-        "texto": "Com calor, o corpo sua. O suor molha a pele e, quando seca, ajuda o corpo a esfriar. Beber água ajuda.",
+        "texto": "A pele e o cérebro percebem quando o corpo está esquentando. Então o corpo sua. O suor molha a pele e, quando seca, ajuda o corpo a esfriar. Beber água também ajuda.",
         "regioes": ["regiao_cabeca", "regiao_peito"],
         "revisado": false
       }
+    },
+    {
+      "id": "dor",
+      "nome": "Dor",
+      "frase": "Eu sinto dor",
+      "icone": "dor",
+      "audio": null,
+      "descobrir": {
+        "titulo": "Por que a gente sente dor?",
+        "texto": "A dor é um sinal de alerta. Quando alguma parte do corpo se machuca, ou pode se machucar, os nervos levam esse recado até o cérebro. Cada pessoa sente a dor do seu jeito. Contar para um adulto ajuda a cuidar.",
+        "regioes": ["regiao_cabeca", "regiao_barriga", "regiao_pernas"],
+        "revisado": false
+      }
+    },
+    {
+      "id": "cansaco",
+      "nome": "Cansaço",
+      "frase": "Eu sinto cansaço",
+      "icone": "cansaco",
+      "audio": null,
+      "descobrir": {
+        "titulo": "De onde vem o cansaço?",
+        "texto": "O cansaço não vem de um lugar só. Depois de correr e brincar muito, os músculos ficam cansados. Quando a gente dorme pouco, o cérebro também fica cansado. Descansar e dormir ajudam o corpo a recuperar a energia.",
+        "regioes": ["regiao_bracos", "regiao_pernas", "regiao_cabeca"],
+        "revisado": false
+      }
+    },
+    {
+      "id": "coceira",
+      "nome": "Coceira",
+      "frase": "Eu sinto coceira",
+      "icone": "coceira",
+      "audio": null,
+      "descobrir": {
+        "titulo": "Por que a gente sente coceira?",
+        "texto": "A pele tem nervos que percebem coisas como uma picada de inseto, uma etiqueta de roupa ou a pele seca. Eles mandam o recado para o cérebro, e a gente sente vontade de coçar. Se a coceira não passa, conte para um adulto.",
+        "regioes": ["regiao_bracos", "regiao_pernas"],
+        "revisado": false
+      }
     }
-  ]
+  ],
+  "opcoesLivres": {
+    "naoSei": { "nome": "Não sei", "fraseSensacao": "Eu sinto alguma coisa, mas não sei o quê", "fraseRegiao": "e não sei onde", "fraseNivel": "Não sei quanto." },
+    "naoQuero": { "nome": "Não quero responder", "titulo": "Tudo bem.", "texto": "Você não precisa responder agora. Pode contar quando quiser." }
+  }
 }

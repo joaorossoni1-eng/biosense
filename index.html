@@ -34,9 +34,12 @@
   <main class="app">
     <section class="palco" aria-label="Boneco 3D">
       <div id="cena" class="cena"></div>
-      <div class="escolha-boneco" role="group" aria-label="Escolher boneco">
-        <button class="tipo" data-tipo="menino" aria-pressed="true">Menino</button>
-        <button class="tipo" data-tipo="menina" aria-pressed="false">Menina</button>
+      <div class="aparencia">
+        <div class="escolha-boneco" role="group" aria-label="Escolher boneco">
+          <button class="tipo" data-tipo="menino" aria-pressed="true">Menino</button>
+          <button class="tipo" data-tipo="menina" aria-pressed="false">Menina</button>
+        </div>
+        <div class="peles" id="peles" role="group" aria-label="Tom de pele"></div>
       </div>
       <p class="dica" id="dica" aria-hidden="true">Toque no boneco</p>
       <div class="girar">
@@ -55,9 +58,10 @@
 
   <dialog id="dlg-info" aria-labelledby="dlg-titulo">
     <h2 id="dlg-titulo">Para adultos</h2>
-    <p><strong>BioSense</strong> ajuda a criança a contar o que sente em três passos: <em>onde</em>, <em>o quê</em> e <em>quanto</em>. No fim, o boneco mostra e fala a frase completa.</p>
+    <p><strong>BioSense</strong> ajuda a criança a contar o que sente em três passos: <em>o que sinto</em>, <em>onde</em> e <em>quanto</em>. No fim, o boneco mostra e fala a frase completa.</p>
     <ul>
-      <li>É um <strong>apoio à comunicação</strong>, não faz diagnóstico. Em caso de dor forte ou persistente, procure um profissional de saúde.</li>
+      <li>É um <strong>apoio à comunicação</strong>. <strong>Não use para diagnóstico, triagem clínica ou avaliação de dor sem mediação profissional.</strong> Em caso de dor forte ou persistente, procure um profissional de saúde.</li>
+      <li>Sensações são pessoais: <strong>não existe resposta certa</strong>. A criança pode escolher "Não sei", "Não quero responder" e contar mais de uma sensação.</li>
       <li><strong>Nada é salvo ou enviado.</strong> Não há login, anúncios ou chat.</li>
       <li>Use os botões no topo para <strong>desligar o som</strong> ou <strong>parar o movimento</strong>.</li>
       <li>Também funciona com teclado: <kbd>Tab</kbd> para andar e <kbd>Enter</kbd> para escolher.</li>

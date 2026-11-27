@@ -4,6 +4,20 @@
 const T = 'stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"';
 
 export const ICONES = {
+  cansaco: `<svg viewBox="0 0 64 64" aria-hidden="true">
+    <rect x="8" y="22" width="40" height="22" rx="5" ${T}/><path d="M52 29v8" ${T}/>
+    <rect x="13" y="27" width="8" height="12" rx="2" fill="currentColor" opacity=".35"/>
+    <path d="M40 8h10l-10 10h10" ${T} stroke-width="3.2"/></svg>`,
+  coceira: `<svg viewBox="0 0 64 64" aria-hidden="true">
+    <path d="M10 46c6-2 12-2 18 0s12 2 18 0 8-2 8-2" ${T}/>
+    <path d="M30 40V18a4 4 0 0 1 8 0v14M38 26a4 4 0 0 1 8 0v8M22 30a4 4 0 0 1 8 0" ${T}/>
+    <path d="M14 14l3 5M8 22l5 2M22 8l1 6" ${T} stroke-width="3"/></svg>`,
+  naosei: `<svg viewBox="0 0 64 64" aria-hidden="true">
+    <circle cx="32" cy="32" r="24" ${T}/>
+    <path d="M24 25a8 8 0 1 1 11 7.4c-2 .9-3 2.4-3 4.6v2" ${T}/>
+    <circle cx="32" cy="46" r="2.6" fill="currentColor"/></svg>`,
+  naoquero: `<svg viewBox="0 0 64 64" aria-hidden="true">
+    <path d="M22 50V22a4 4 0 0 1 8 0v16M30 18a4 4 0 0 1 8 0v20M38 22a4 4 0 0 1 8 0v18M22 34l-4-5a4 4 0 0 0-6 5l8 12c3 5 7 8 14 8h2c7 0 12-5 12-12v-6" ${T}/></svg>`,
   dor: `<svg viewBox="0 0 64 64" aria-hidden="true">
     <rect x="10" y="22" width="44" height="20" rx="10" ${T} transform="rotate(-35 32 32)"/>
     <rect x="25" y="25" width="14" height="14" rx="3" fill="currentColor" opacity=".25" transform="rotate(-35 32 32)"/>

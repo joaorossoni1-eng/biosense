@@ -33,6 +33,8 @@ As regras valem para os dois modelos.
 4. **Leve:** até ~30 mil triângulos no total. Use *Decimate* se precisar.
 5. **Animações (opcional na V1):** ações curtas e lentas (respirar, tremer de frio devagar). Nada brusco ou piscante.
 
+**Tom de pele:** dê ao material da pele um nome contendo `pele` (ex.: `pele`). O app troca a cor dele pelos 4 tons do seletor.
+
 ## Ponto de partida
 
 `public/modelos/boneco-provisorio-menino.glb` e `boneco-provisorio-menina.glb` são os bonecos atuais do app, já com as regiões e os detalhes `fixo_` nomeados. Importe no Blender (`File → Import → glTF 2.0`) e use como referência de proporção ou como base para esculpir o modelo final.

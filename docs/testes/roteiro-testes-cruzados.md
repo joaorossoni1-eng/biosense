@@ -20,12 +20,12 @@ Leia cada tarefa em voz alta, sem dizer onde clicar.
 
 | # | Tarefa | Sucesso quando… |
 |---|---|---|
-| **T1** | "Imagine que você é uma criança com dor de barriga forte. Conte isso para o app." | Chega ao resumo "Eu sinto dor na barriga. Muito." |
-| **T2** | "Agora troque o boneco para o outro e gire para ver as costas." | Troca o boneco e gira 180° |
-| **T3** | "Conte que você está com um pouco de frio no corpo todo." | Resumo com frio, corpo todo, pouco |
-| **T4** | "Você escolheu errado: era sede, não frio. Corrija sem começar do zero." | Usa "Trocar a resposta" ou "Voltar" |
-| **T5** | "Descubra por que a gente sente sede." | Abre o modo Descobrir na sede |
-| **T6** | "O som está incomodando. Desligue. Depois pare os movimentos." | Usa os dois botões do topo |
+| **T1** | "Imagine que você é uma criança com dor de barriga forte. Conte isso para o app." | Chega ao cartão "Eu sinto dor na barriga. Muito." |
+| **T2** | "Agora troque o boneco e o tom de pele, e gire para ver as costas." | Troca boneco e tom e gira 180° |
+| **T3** | "Conte também que está com um pouco de coceira nas pernas, no mesmo cartão." | Cartão com 2 linhas |
+| **T4** | "Era médio, não pouco. Corrija sem começar do zero." | Usa "Trocar a última resposta" |
+| **T5** | "Você não sabe o que sente, nem onde. Conte isso." Depois: "Descubra de onde vem o cansaço." | Usa "Não sei" e abre o Descobrir no cansaço |
+| **T6** | "O som está incomodando. Desligue. Depois pare os movimentos. Por fim, imprima o cartão." | Usa os botões do topo e "Imprimir" |
 | **T7** | "Faça a tarefa 1 de novo só com o teclado." (no computador) | Completa com Tab e Enter |
 
 ## Perguntas depois das tarefas
@@ -53,8 +53,9 @@ Para cada texto do modo Descobrir (`public/conteudo/sensacoes.json`):
 |---|---|---|---|---|
 | Dor | | | | |
 | Fome | | | | |
-| Sede | | | | |
-| Enjoo | | | | |
+| Cansaço | | | | |
+| Coceira | | | | |
+| Como o corpo sente? (introdução) | | | | |
 | Frio | | | | |
 | Calor | | | | |
 

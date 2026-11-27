@@ -28,7 +28,7 @@ tipo: o que foi feito
 |---|---|---|
 | `docs` | Textos e documentação | `docs: adiciona fontes do Censo Escolar 2024` |
 | `design` | Logo, paleta, imagens | `design: exporta logo negativo em PNG` |
-| `conteudo` | Textos do produto, glossário | `conteudo: revisa explicação da sede` |
+| `conteudo` | Textos do produto, glossário | `conteudo: revisa explicação da coceira` |
 | `3d` | Modelos e animações | `3d: separa malhas das 8 regiões` |
 | `feat` | Funcionalidade nova no código | `feat: detecta toque nas regiões do boneco` |
 | `fix` | Correção | `fix: corrige áudio repetido na escala` |
@@ -40,7 +40,7 @@ Repositório: https://github.com/joaorossoni1-eng/biosense
 | Integrante | Commit sugerido |
 |---|---|
 | Jessica | Completar a própria linha na tabela da equipe (README, seção 5) e revisar a seção 1 (problema e bases de dados) |
-| Lara | Completar a própria linha e revisar `docs/conteudo-mvp.md` |
+| Lara | Completar a própria linha e revisar `docs/grupo5/textos-e-falas.md` e o glossário |
 | Fernanda | Completar a própria linha e revisar a seção 4 do README (pitch e diferencial) |
 | Yan | Completar a própria linha e revisar `docs/modelo-blender.md` |
 | João Vitor | Estrutura inicial do repositório, identidade visual e protótipo |
