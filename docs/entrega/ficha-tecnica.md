@@ -51,7 +51,8 @@
 |---|---|---|
 | Código do BioSense | Equipe BioSense | _a definir com os docentes_ (sugestão: MIT, para permitir a doação e reuso) |
 | Logo, paleta e pictogramas | Equipe BioSense (criação própria) | _a definir junto com o código_ (sugestão: CC BY 4.0) |
-| Bonecos 3D provisórios (menino e menina) | Equipe BioSense (criação própria) | Idem |
+| Bonecos 3D (menino e menina, Blender) | Equipe BioSense (criação própria) | Idem |
+| Blender | Blender Foundation | GPL (ferramenta; os modelos gerados são da equipe) |
 | Textos do modo Descobrir | Equipe BioSense, com revisão da Prof.ª Raphaela | Idem |
 | [Three.js](https://github.com/mrdoob/three.js) | three.js authors | MIT |
 | [Vite](https://github.com/vitejs/vite) | Vite contributors | MIT |

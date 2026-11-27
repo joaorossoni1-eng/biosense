@@ -2,8 +2,8 @@
 
 | Elemento | Situação V2 | Requisitos | Responsável |
 |---|---|---|---|
-| **Boneco menino** | ✅ Provisório gerado em código (`public/modelos/boneco-provisorio-menino.glb`) | Proporções de criança, rosto amigável, roupas lisas | Yan (modelo final no Blender) |
-| **Boneca menina** | ✅ Provisório (`boneco-provisorio-menina.glb`) | Idem; cabelo não pode cobrir o pescoço (região da garganta) | Yan |
+| **Boneco menino** | ✅ Modelado no Blender (`public/modelos/boneco-menino.glb`, ~25 mil triângulos) | Proporções de criança, rosto amigável, roupas lisas | Yan (modelo final no Blender) |
+| **Boneca menina** | ✅ Modelada no Blender (`boneco-menina.glb`, ~27 mil triângulos) | Idem; cabelo não pode cobrir o pescoço (região da garganta) | Yan |
 | **Tons de pele (4)** | ✅ No app | `#F3D2B5`, `#E2AE85`, `#B97D52`, `#7A4B30`; no Blender, material da pele com nome contendo `pele` | Yan / João |
 | **8 regiões tocáveis** | ✅ | Objetos separados: `regiao_cabeca`, `regiao_garganta`, `regiao_peito`, `regiao_barriga`, `regiao_bracos`, `regiao_maos`, `regiao_pernas`, `regiao_pes` | Yan |
 | **Detalhes fixos** (olhos, sobrancelhas, boca, bochechas, cabelo, laço) | ✅ | Não mudam de cor ao selecionar; no Blender, nome começando com `fixo_` | Yan |

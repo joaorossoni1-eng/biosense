@@ -42,7 +42,8 @@ Histórico das decisões de projeto: o que mudou, por quê e com base em qual fe
 | D17 | Aviso explícito: **não usar para diagnóstico, triagem ou avaliação de dor sem mediação profissional** | Ponto de atenção para validação científica | Guia do Grupo 5 |
 | D18 | No celular, seletor de aparência movido para baixo | Cobria o rosto do boneco | Teste interno |
 | D19 | Voz: preferir a voz instalada no aparelho e repetir com ela se a voz online falhar; botão "Testar som" | Sem som no Microsoft Edge | Teste da equipe (27/11) |
-| D20 | Lógica do cartão separada em `frases.js` + 15 testes automáticos rodando antes de cada publicação | Qualidade técnica e evitar regressões ao editar o conteúdo | Critérios do Checkpoint 2 |
+| D20 | Lógica do cartão separada em `frases.js` + testes automáticos (15, depois 25 com os modelos 3D) rodando antes de cada publicação | Qualidade técnica e evitar regressões ao editar o conteúdo | Critérios do Checkpoint 2 |
+| D21 | Bonecos modelados no Blender (menino e menina, ~26 mil triângulos), gerados por script versionado em `tools/blender/`; guia de exportação corrigido (sem Draco, sem malha única com armature) | Substituir as formas geradas em código; o guia antigo permitia exportar com Draco, que o app não abre | Equipe (27/11) |
 
 ## Feedback recebido e decisões futuras
 
@@ -58,7 +59,7 @@ Prints da V1: [`../prints/v1/`](../prints/v1/) · Prints da V2: [`../prints/`](.
 
 | Aspecto | V1 | V2 |
 |---|---|---|
-| Boneco 3D | Formas geradas no código | _Modelos do Blender?_ |
+| Boneco 3D | Formas geradas no código | Modelos do Blender (menino e menina) |
 | Voz | Voz do aparelho | _Narração gravada?_ |
 | Textos do Descobrir | Rascunho, "em revisão" | _Validados?_ |
 | Pictogramas | Desenhos próprios | _Mantidos ou ARASAAC?_ |

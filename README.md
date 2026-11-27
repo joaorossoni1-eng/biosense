@@ -91,7 +91,7 @@ Checklist completo: [`docs/grupo5/checklist-acessibilidade.md`](docs/grupo5/chec
 
 | Item | Hoje | Próximo passo |
 |---|---|---|
-| Bonecos 3D | Gerados em código (menino e menina, 4 tons de pele) | Modelos do Blender ([como exportar](docs/modelo-blender.md)) |
+| Bonecos 3D | ✅ **Modelos do Blender** (menino e menina, ~26 mil triângulos cada), com reserva em código | Ajustes finos de modelagem pelo MA3D ([como editar](docs/modelo-blender.md)) |
 | Voz | Voz do aparelho em pt-BR | Narração gravada (o app já toca arquivos indicados no JSON) |
 | Textos do Descobrir | Marcados "em revisão científica" | Revisão da Prof.ª Raphaela |
 | Pictogramas e escala | Criação própria | Validar com os profissionais da instituição |
@@ -106,11 +106,11 @@ Checklist completo: [`docs/grupo5/checklist-acessibilidade.md`](docs/grupo5/chec
 | Fluxo planejado: onde → o quê → quanto | Fluxo **o que sinto → onde → quanto → cartão**, com toque direto no boneco 3D |
 | 6 sensações provisórias (com sede e enjoo) | 6 sensações do guia do grupo: **fome, frio, calor, dor, cansaço, coceira** |
 | Uma sensação por vez | **Mais de uma sensação** no mesmo cartão (até 4), **imprimível** |
-| Boneco único | **Menino e menina** + **4 tons de pele** |
+| Boneco único, formas simples | **Menino e menina modelados no Blender** + **4 tons de pele** |
 | — | **"Não sei"** e **"Não quero responder"** em todas as etapas |
 | Modo Descobrir previsto | Modo Descobrir com introdução **pele, nervos e cérebro** e mecanismos diferentes por sensação |
 | Identidade visual | Identidade aplicada no app (cores, fontes, pictogramas próprios) |
-| — | **15 testes automáticos** rodando antes de cada publicação |
+| — | **25 testes automáticos** rodando antes de cada publicação |
 | — | Vídeo de demonstração narrado, documentação de entrega e ficha científica |
 
 ### Retornos dos professores incorporados
@@ -177,7 +177,7 @@ Abra o endereço que aparecer no terminal (normalmente `http://localhost:5173`).
 | `npm run dev` | Servidor de desenvolvimento, recarrega a cada alteração |
 | `npm run build` | Gera a versão final em `dist/` |
 | `npm run preview` | Abre a versão final localmente (com modo offline ativo) |
-| `npm test` | Roda os 15 testes automáticos (conteúdo e lógica do cartão) |
+| `npm test` | Roda os 25 testes automáticos (conteúdo, lógica do cartão e modelos 3D) |
 
 **Publicação:** a cada `push` na branch `main`, o GitHub Actions ([`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)) gera o build e publica no GitHub Pages. Na primeira vez, ative em **Settings → Pages → Source: GitHub Actions**.
 
@@ -196,7 +196,7 @@ index.html ──► src/js/main.js ──────── estado do fluxo, te
 
 **Dados:** não há backend nem dados de usuário. O conteúdo vem de arquivos JSON em `public/conteudo/` (os "dados" do app), e as respostas da criança ficam só na memória da página e somem ao fechar. Apenas as preferências de som, movimento e aparência do boneco ficam no aparelho.
 
-**Testes:** `tests/conteudo.test.js` confere se o conteúdo está completo e coerente com o boneco 3D (ids das regiões, pictogramas, 6 sensações, escala); `tests/frases.test.js` testa a montagem do cartão, inclusive "não sei" e mais de uma sensação. O GitHub Actions roda `npm test` antes de publicar: se um teste falhar, o site não é atualizado.
+**Testes:** `tests/conteudo.test.js` confere se o conteúdo está completo e coerente com o boneco 3D (ids das regiões, pictogramas, 6 sensações, escala); `tests/frases.test.js` testa a montagem do cartão, inclusive "não sei" e mais de uma sensação; `tests/modelos.test.js` abre os bonecos do Blender e confere as 8 regiões, o material `pele`, os detalhes `fixo_`, a ausência de Draco e o limite de triângulos. O GitHub Actions roda `npm test` antes de publicar: se um teste falhar, o site não é atualizado.
 
 ### Tecnologias utilizadas
 
@@ -210,7 +210,7 @@ index.html ──► src/js/main.js ──────── estado do fluxo, te
 | Lexend e Atkinson Hyperlegible | OFL | Tipografia, incluída no projeto para funcionar offline |
 | node:test (Node.js) | 18+ | Testes automáticos, sem dependências extras |
 | GitHub Actions + GitHub Pages | — | Testes + publicação automática |
-| Blender → glTF/GLB | — | Modelo final do boneco (V2) |
+| Blender (bpy) → glTF/GLB | 5.3 | Modelagem dos bonecos por script (`tools/blender/`), exportação em GLB |
 
 ---
 
@@ -433,7 +433,7 @@ biosense/
 │   └── css/estilo.css           ← tokens da identidade visual e layout
 ├── public/
 │   ├── conteudo/                ← sensacoes.json, regioes.json, escala.json (editáveis)
-│   ├── modelos/                 ← boneco-provisorio-menino/menina.glb (base para o Blender); boneco-menino/menina.glb na V2
+│   ├── modelos/                 ← boneco-menino.glb e boneco-menina.glb (Blender); boneco-provisorio-* (V1, referência)
 │   ├── audio/                   ← narrações gravadas (V2)
 │   ├── fontes/  icones/         ← fontes offline e ícones do app
 │   ├── manifest.webmanifest     ← PWA
@@ -450,6 +450,7 @@ biosense/
 │   ├── roteiro-video.md         ← roteiro do vídeo de demonstração
 │   └── como-contribuir.md       ← fluxo de commits da equipe
 ├── tests/                       ← testes automáticos (npm test)
+├── tools/blender/               ← script que modela os bonecos + arquivos .blend editáveis
 └── .github/workflows/deploy.yml ← testes + publicação no GitHub Pages
 ```
 
@@ -462,7 +463,7 @@ biosense/
 - [x] Pacote de entrega e entrega mínima do grupo (rascunhos)
 - [ ] Revisão científica dos textos pela Prof.ª Raphaela
 - [ ] Visita à instituição parceira: validar pictogramas, linguagem e escala com os profissionais
-- [ ] Modelos finais no Blender (`public/modelos/boneco-menino.glb` e `boneco-menina.glb`)
+- [x] Bonecos modelados no Blender (`public/modelos/boneco-menino.glb` e `boneco-menina.glb`)
 - [ ] Ajustes pós-visita e apresentação no BioDesign Day (07 e 08/12)
 
 ---
