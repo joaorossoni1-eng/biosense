@@ -30,7 +30,10 @@ Prints reais de cada tela em [`../prints/`](../prints/).
 | 4 | **Cartão final** | "Mostre para um adulto"; uma linha por sensação (pictograma, frase, bolinhas, nível); boneco com cada região na cor do seu nível, pulsando devagar | Ouvir de novo; contar mais uma; imprimir; começar de novo; trocar a última; saber mais | Todas as frases, em ordem |
 | 5 | **Não quero responder** | "Tudo bem. Você não precisa responder agora. Pode contar quando quiser." | Ver o que já contei / Começar de novo | A mesma frase |
 | 6 | **Descobrir** | 6 sensações; cartão com "Como o corpo sente?" ou a explicação escolhida; selo "em revisão científica" | Escolher; Ouvir; "Contar que eu sinto…" leva ao passo 2 já com a sensação | Título + texto |
-| — | **Para adultos** (ⓘ) | Uso como apoio à comunicação; **não usar para diagnóstico, triagem ou avaliação de dor sem mediação profissional**; não há resposta certa; privacidade; controles | Fechar | — |
+| 1a | **Ver um exemplo** | Faixa "Exemplo" no topo; o app escolhe dor → barriga → médio e mostra o cartão | Só assistir; "Parar o exemplo" a qualquer momento | "Veja um exemplo…" e, no fim, "Agora é a sua vez" |
+| 1b | **Preciso de ajuda** | Botão em todas as etapas | Vai ao cartão com "Preciso de ajuda para explicar o que sinto." | A mesma frase |
+| 7 | **Meu corpo está mudando** (opcional) | Abertura + 6 cenas (ver [`meu-corpo.md`](meu-corpo.md)); progresso "Parte X de 6"; ilustração; atividade | Voltar / Continuar; Ouvir; atividades por toque, arrasto ou teclado | Título, texto e instrução de cada cena |
+| — | **Para adultos** (ⓘ) | Uso como apoio à comunicação; **não usar para diagnóstico, triagem ou avaliação de dor sem mediação profissional**; não há resposta certa; privacidade; controles | Escolher a ordem das perguntas; ligar "Meu corpo está mudando"; fechar | — |
 
 ## Exemplos de cartão final
 

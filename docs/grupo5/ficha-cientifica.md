@@ -5,7 +5,7 @@
 | Campo | Conteúdo |
 |---|---|
 | **Nome do produto e integrantes** | **BioSense: O que eu sinto?** — Jessica Caporal, Lara Falcão e Fernanda Gouveia (Biomedicina); Yan Dias e João Rossoni (Tecnologia) |
-| **Faixa etária e contexto de uso** _(a confirmar com a instituição)_ | Hipótese de trabalho: crianças de 6 a 12 anos, em escola, sala de recursos, clínica ou ONG, **sempre com mediação de um adulto**. Tablet, celular ou computador |
+| **Faixa etária e contexto de uso** _(a confirmar com a instituição)_ | Hipótese de trabalho: crianças e adolescentes de 6 a 15 anos (o parecer complementar fala em "até 15 anos"; o módulo de menstruação é para 9 a 15), em escola, sala de recursos, clínica ou ONG, **sempre com mediação de um adulto**. Tablet, celular ou computador |
 | **Barreira de aprendizagem identificada** | Algumas crianças têm dificuldade de **perceber** sensações do próprio corpo e de **comunicá-las** (o que sentem, onde e quanto). O corpo humano costuma ser ensinado com imagens 2D e termos técnicos, sem relação com a experiência da própria criança |
 | **Objetivo observável para a criança** | Com mediação, a criança **escolhe uma sensação, indica uma região no boneco e marca uma intensidade** (ou escolhe "não sei" / "não quero responder"), e **mostra o cartão final** a um adulto |
 

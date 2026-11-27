@@ -36,7 +36,7 @@ Escala de 1 (discordo totalmente) a 5 (concordo totalmente):
 2. Os desenhos das sensações são fáceis de reconhecer.
 3. A escala pouco/médio/muito é clara.
 4. Nada na tela foi barulhento, rápido ou brilhante demais.
-5. Uma criança de 6 a 12 anos conseguiria usar com pouca ajuda.
+5. Uma criança ou adolescente de até 15 anos conseguiria usar com pouca ajuda.
 6. O boneco é agradável e amigável.
 
 Perguntas abertas:
@@ -60,3 +60,23 @@ Para cada texto do modo Descobrir (`public/conteudo/sensacoes.json`):
 | Calor | | | | |
 
 Também revisar: nomes das 8 regiões, as frases de resumo e as regiões destacadas em cada sensação no modo Descobrir.
+
+## Critérios do parecer complementar (instituição parceira)
+
+Para cada participante, marque o que foi observado. Não é prova: o objetivo é saber que apoio cada pessoa precisa.
+
+| Critério | Pergunta | Observação |
+|---|---|---|
+| Compreensão científica | Consegue explicar, apontar ou ordenar ao menos um conceito correto? (ex.: tocar a região certa, ordenar a troca do absorvente) | |
+| Compreensão das instruções | Precisou de demonstração ("Ver um exemplo"), leitura, áudio ou apoio do adulto? | |
+| Acessibilidade | Conseguiu pausar, desligar som e movimento, voltar e usar teclado ou toque? | |
+| Conforto sensorial | Alguma cor, som, movimento ou imagem incomodou? | |
+| Autonomia | Concluiu uma etapa com o nível de apoio adequado (sem exigir independência total)? | |
+| Faixa etária | O boneco, as ilustrações e a linguagem combinam com a idade (até 15 anos)? | |
+
+Tarefas extras da V2.1:
+
+- No "Para adultos", trocar a ordem para "Onde → O que sinto → Quanto" e contar uma sensação.
+- Tocar "Ver um exemplo" e depois contar a própria sensação.
+- No Descobrir, trocar o nível para "Aprofundamento" e ouvir o texto.
+- (9 a 15 anos, com autorização do responsável) Ligar "Meu corpo está mudando" e fazer as cenas 3 e 4.

@@ -22,6 +22,7 @@
     <nav class="modos" aria-label="Modo">
       <button class="modo" data-modo="contar" aria-pressed="true">Contar</button>
       <button class="modo" data-modo="descobrir" aria-pressed="false">Descobrir</button>
+      <button class="modo" data-modo="corpo" id="modo-corpo" aria-pressed="false" hidden>Meu corpo</button>
     </nav>
 
     <div class="ajustes">
@@ -49,6 +50,10 @@
     </section>
 
     <section class="painel" id="painel" tabindex="-1">
+      <div class="faixa-exemplo" id="faixa-exemplo" hidden>
+        <span>Exemplo</span>
+        <button class="botao" id="parar-exemplo" type="button">Parar o exemplo</button>
+      </div>
       <ol class="progresso" id="progresso" aria-label="Etapas"></ol>
       <div id="conteudo" class="conteudo"></div>
     </section>
@@ -58,14 +63,24 @@
 
   <dialog id="dlg-info" aria-labelledby="dlg-titulo">
     <h2 id="dlg-titulo">Para adultos</h2>
-    <p><strong>BioSense</strong> ajuda a criança a contar o que sente em três passos: <em>o que sinto</em>, <em>onde</em> e <em>quanto</em>. No fim, o boneco mostra e fala a frase completa.</p>
+    <p><strong>BioSense</strong> ajuda crianças e adolescentes (até 15 anos) a contar o que sentem em três passos: <em>o que sinto</em>, <em>onde</em> e <em>quanto</em>. No fim, o boneco mostra e fala a frase completa.</p>
     <ul>
       <li>É um <strong>apoio à comunicação</strong>. <strong>Não use para diagnóstico, triagem clínica ou avaliação de dor sem mediação profissional.</strong> Em caso de dor forte ou persistente, procure um profissional de saúde.</li>
-      <li>Sensações são pessoais: <strong>não existe resposta certa</strong>. A criança pode escolher "Não sei", "Não quero responder" e contar mais de uma sensação.</li>
+      <li>Sensações são pessoais: <strong>não existe resposta certa</strong>. A criança pode escolher "Não sei", "Não consigo localizar", "Não quero responder", "Preciso de ajuda" e contar mais de uma sensação.</li>
+      <li>Antes de começar, use <strong>"Ver um exemplo"</strong> para mostrar como funciona.</li>
       <li><strong>Nada é salvo ou enviado.</strong> Não há login, anúncios ou chat.</li>
       <li>Use os botões no topo para <strong>desligar o som</strong> ou <strong>parar o movimento</strong>.</li>
       <li>Também funciona com teclado: <kbd>Tab</kbd> para andar e <kbd>Enter</kbd> para escolher.</li>
     </ul>
+    <fieldset class="opcoes-adulto">
+      <legend>Ordem das perguntas</legend>
+      <label><input type="radio" name="ordem" value="oque"> O que sinto? → Onde? → Quanto?</label>
+      <label><input type="radio" name="ordem" value="onde"> Onde? → O que sinto? → Quanto?</label>
+    </fieldset>
+    <fieldset class="opcoes-adulto">
+      <legend>Módulos</legend>
+      <label><input type="checkbox" id="opt-corpo"> Mostrar <strong>"Meu corpo está mudando"</strong> (puberdade e menstruação, 9 a 15 anos)</label>
+    </fieldset>
     <div class="teste-som">
       <button class="botao" id="btn-testar-som" type="button">🔊 <span>Testar som</span></button>
       <p class="pequeno" id="diag-som" aria-live="polite">Sem som? Confira o volume do aparelho, o botão 🔊 no topo e, no iPhone/iPad, desligue o modo silencioso.</p>

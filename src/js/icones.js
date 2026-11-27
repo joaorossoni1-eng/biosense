@@ -4,6 +4,10 @@
 const T = 'stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"';
 
 export const ICONES = {
+  ajuda: `<svg viewBox="0 0 64 64" aria-hidden="true">
+    <circle cx="24" cy="16" r="7" ${T}/><path d="M12 54V38a12 12 0 0 1 24 0v16" ${T}/>
+    <path d="M36 30l10-14" ${T}/><circle cx="48" cy="12" r="4" fill="currentColor"/>
+    <path d="M44 40h12M50 34v12" ${T}/></svg>`,
   cansaco: `<svg viewBox="0 0 64 64" aria-hidden="true">
     <rect x="8" y="22" width="40" height="22" rx="5" ${T}/><path d="M52 29v8" ${T}/>
     <rect x="13" y="27" width="8" height="12" rx="2" fill="currentColor" opacity=".35"/>
@@ -71,6 +75,7 @@ export function miniBoneco(regiao) {
 }
 
 export const ICONES_UI = {
+  play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>',
   som: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>',
   semSom: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   movimento: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c3-6 6-6 9 0s6 6 9 0" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>',

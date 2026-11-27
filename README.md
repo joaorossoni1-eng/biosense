@@ -39,7 +39,7 @@
 
 ## Produto (V2)
 
-O BioSense é uma aplicação web em 3D. A criança escolhe o boneco e conta o que sente em **três passos, sempre na mesma ordem**. No fim, o app mostra e fala um **cartão visual** para ela mostrar a um adulto.
+O BioSense é uma aplicação web em 3D. A criança escolhe o boneco e conta o que sente em **três passos, sempre na mesma ordem (o adulto pode escolher qual)**. No fim, o app mostra e fala um **cartão visual** para ela mostrar a um adulto.
 
 | Etapa | O que acontece |
 |---|---|
@@ -49,7 +49,10 @@ O BioSense é uma aplicação web em 3D. A criança escolhe o boneco e conta o q
 | **3. Quanto?** | Pouco ●○○ · médio ●●○ · muito ●●● — cor, bolinhas, altura de barra e voz. O boneco pinta a região na cor do nível |
 | **Em todas as etapas** | **"Não sei"** e **"Não quero responder"**. Não existe resposta certa |
 | **Cartão final** | Uma linha por sensação: dá para **contar mais de uma** (até 4), cada região colorida no seu nível. Ouvir de novo, **imprimir**, trocar a última resposta, começar de novo |
-| **Modo Descobrir** | "Como o corpo sente?" (pele, nervos e cérebro) + uma explicação por sensação, sem reduzir tudo a um único mecanismo |
+| **Modo Descobrir** | "Como o corpo sente?" (pele, nervos e cérebro) + uma explicação por sensação, sem reduzir tudo a um único mecanismo, em **3 níveis**: iniciante, intermediário e aprofundamento |
+| **Ajuda** | **"Ver um exemplo"** demonstra uma rodada antes de começar; **"Não consigo localizar"** na etapa Onde; **"Preciso de ajuda"** em todas as etapas |
+| **Para adultos** | Escolhe a **ordem das perguntas** (O que sinto → Onde → Quanto, ou Onde → O que sinto → Quanto) e liga o módulo **"Meu corpo está mudando"** |
+| **Meu corpo está mudando** | Módulo opcional sobre puberdade e menstruação (9 a 15 anos): 6 cenas curtas com voz, esquema do útero, montar a bolsinha, arrastar o absorvente, ordenar a troca, "o que posso sentir" e "quem pode me ajudar". Detalhes em [`docs/grupo5/meu-corpo.md`](docs/grupo5/meu-corpo.md) |
 
 > **O BioSense não é ferramenta de diagnóstico, triagem clínica ou avaliação de dor.** É um apoio à comunicação, sempre com mediação de um adulto.
 
@@ -72,6 +75,10 @@ O BioSense é uma aplicação web em 3D. A criança escolhe o boneco e conta o q
 | Cartão impresso | Celular |
 |---|---|
 | <img src="docs/prints/v2-05-impressao.png" alt="Versão para impressão do cartão" width="300"> | <img src="docs/prints/v2-09-celular.png" alt="Tela inicial no celular" width="140"> |
+
+| Para adultos: ordem e módulo | Meu corpo: o que é a menstruação | Meu corpo: trocar o absorvente |
+|---|---|---|
+| <img src="docs/prints/v2-10-para-adultos.png" alt="Diálogo Para adultos com a escolha da ordem das perguntas e a opção do módulo Meu corpo está mudando" width="300"> | <img src="docs/prints/v2-11-meu-corpo-esquema.png" alt="Esquema do útero com a vagina destacada no passo 3" width="300"> | <img src="docs/prints/v2-12-meu-corpo-troca.png" alt="Absorvente colocado na calcinha e passos da troca em ordem" width="300"> |
 
 ### Acessibilidade
 
@@ -110,7 +117,7 @@ Checklist completo: [`docs/grupo5/checklist-acessibilidade.md`](docs/grupo5/chec
 | — | **"Não sei"** e **"Não quero responder"** em todas as etapas |
 | Modo Descobrir previsto | Modo Descobrir com introdução **pele, nervos e cérebro** e mecanismos diferentes por sensação |
 | Identidade visual | Identidade aplicada no app (cores, fontes, pictogramas próprios) |
-| — | **25 testes automáticos** rodando antes de cada publicação |
+| — | **41 testes automáticos** rodando antes de cada publicação |
 | — | Vídeo de demonstração narrado, documentação de entrega e ficha científica |
 
 ### Retornos dos professores incorporados
@@ -128,7 +135,18 @@ O **guia de trabalho do Grupo 5** (Prof.ª Raphaela Pascarelli e Prof. Hercules 
 | Boneco 3D inclusivo e selecionável | Menino/menina + 4 tons de pele |
 | Cartão visual final | Cartão na tela + impressão |
 
-Todas as decisões, com motivo e origem: [`docs/entrega/registro-evolucao.md`](docs/entrega/registro-evolucao.md) (D1–D18). Prints da V1 em [`docs/prints/v1/`](docs/prints/v1/).
+### Parecer técnico complementar (27/11)
+
+| Pedido do parecer | Como foi atendido |
+|---|---|
+| Personalização; sequência "onde → o quê → quanto" | O adulto escolhe a ordem; as duas sequências funcionam |
+| "Não sei", "não quero responder", "não consigo localizar" e ajuda do adulto | Todas as opções nas etapas; "Preciso de ajuda" entra no cartão |
+| Exemplo demonstrado antes de jogar | Botão "Ver um exemplo" |
+| Escolha de dificuldade em vez de supor pela idade | 3 níveis no Descobrir |
+| Novo módulo "Meu corpo está mudando — entendendo a menstruação" | Construído, com as 6 cenas e as 4 interações propostas; em revisão científica |
+| Critérios de teste e público até 15 anos | No roteiro de testes e em toda a documentação |
+
+Resposta completa: [`docs/entrega/parecer-complementar.md`](docs/entrega/parecer-complementar.md). Todas as decisões, com motivo e origem: [`docs/entrega/registro-evolucao.md`](docs/entrega/registro-evolucao.md) (D1–D28). Prints da V1 em [`docs/prints/v1/`](docs/prints/v1/).
 
 ---
 
@@ -156,6 +174,8 @@ Todas as decisões, com motivo e origem: [`docs/entrega/registro-evolucao.md`](d
 | Referências | [`docs/grupo5/referencias.md`](docs/grupo5/referencias.md) |
 | Lista de elementos 3D | [`docs/grupo5/elementos-3d.md`](docs/grupo5/elementos-3d.md) |
 | Checklist de acessibilidade | [`docs/grupo5/checklist-acessibilidade.md`](docs/grupo5/checklist-acessibilidade.md) |
+| Módulo "Meu corpo está mudando" (roteiro, revisão e referências) | [`docs/grupo5/meu-corpo.md`](docs/grupo5/meu-corpo.md) |
+| Resposta ao parecer técnico complementar | [`docs/entrega/parecer-complementar.md`](docs/entrega/parecer-complementar.md) |
 
 ## Pacote de entrega (BioDesign Inclusivo)
 
@@ -190,7 +210,7 @@ Abra o endereço que aparecer no terminal (normalmente `http://localhost:5173`).
 | `npm run dev` | Servidor de desenvolvimento, recarrega a cada alteração |
 | `npm run build` | Gera a versão final em `dist/` |
 | `npm run preview` | Abre a versão final localmente (com modo offline ativo) |
-| `npm test` | Roda os 25 testes automáticos (conteúdo, lógica do cartão e modelos 3D) |
+| `npm test` | Roda os 41 testes automáticos (conteúdo, lógica do cartão, ordem das perguntas, módulo "Meu corpo" e modelos 3D) |
 
 **Publicação:** a cada `push` na branch `main`, o GitHub Actions ([`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)) gera o build e publica no GitHub Pages. Na primeira vez, ative em **Settings → Pages → Source: GitHub Actions**.
 
@@ -256,7 +276,7 @@ O BioSense **não diagnostica** nem substitui profissionais de saúde. É um **a
 
 | | |
 |---|---|
-| **Usuário principal** | Crianças de aproximadamente 6 a 12 anos com TEA, TDAH, deficiência intelectual, dificuldades de linguagem ou outras necessidades educacionais específicas |
+| **Usuário principal** | Crianças e adolescentes de aproximadamente 6 a 15 anos (parecer complementar: "até 15 anos") com TEA, TDAH, deficiência intelectual, dificuldades de linguagem ou outras necessidades educacionais específicas |
 | **Mediadores** | Professores de sala comum e de AEE (Atendimento Educacional Especializado), terapeutas ocupacionais, fonoaudiólogos, psicólogos e famílias |
 | **Contexto de uso** | Escola, sala de recursos, clínica/ONG ou casa, em tablet, celular ou computador, sempre com um adulto por perto |
 | **Instituição parceira** | Escola ou ONG que atende esse público (a definir com os docentes; o produto final será doado a ela) |
@@ -453,7 +473,7 @@ biosense/
 │   └── sw.js                    ← modo offline
 ├── assets/identidade/           ← logo, símbolo e paleta
 ├── docs/
-│   ├── grupo5/                  ← 6 entregas de Biomedicina: ficha, storyboard, glossário, falas, referências, 3D, acessibilidade, pacote p/ Tecnologia, revisão V1
+│   ├── grupo5/                  ← 6 entregas de Biomedicina: ficha, storyboard, glossário, falas, referências, 3D, acessibilidade, pacote p/ Tecnologia, revisão V1, módulo Meu corpo
 │   ├── entrega/                 ← guia pedagógico, manual, ficha técnica, registro da evolução
 │   ├── testes/                  ← roteiro e relatório dos testes cruzados
 │   ├── apresentacao/            ← roteiro do pitch e do vídeo final

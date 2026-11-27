@@ -29,7 +29,7 @@ Ao usar o BioSense, espera-se que a criança:
 
 | | |
 |---|---|
-| **Crianças** | Aproximadamente 6 a 12 anos, com TEA, TDAH, deficiência intelectual, dificuldades de linguagem ou outras necessidades educacionais específicas. Também pode ser usado com a turma toda |
+| **Crianças** | Aproximadamente 6 a 15 anos (o módulo "Meu corpo está mudando" é para 9 a 15 anos), com TEA, TDAH, deficiência intelectual, dificuldades de linguagem ou outras necessidades educacionais específicas. Também pode ser usado com a turma toda |
 | **Pré-requisitos** | Conseguir tocar na tela ou apontar. Não é preciso ler: tudo tem imagem e voz |
 | **Mediação** | Sempre com um adulto por perto, sobretudo nas primeiras sessões |
 

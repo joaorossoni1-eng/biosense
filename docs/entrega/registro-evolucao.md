@@ -45,12 +45,26 @@ Histórico das decisões de projeto: o que mudou, por quê e com base em qual fe
 | D20 | Lógica do cartão separada em `frases.js` + testes automáticos (15, depois 25 com os modelos 3D) rodando antes de cada publicação | Qualidade técnica e evitar regressões ao editar o conteúdo | Critérios do Checkpoint 2 |
 | D21 | Bonecos modelados no Blender (menino e menina, ~26 mil triângulos), gerados por script versionado em `tools/blender/`; guia de exportação corrigido (sem Draco, sem malha única com armature) | Substituir as formas geradas em código; o guia antigo permitia exportar com Draco, que o app não abre | Equipe (27/11) |
 
+## Decisões do parecer técnico complementar (27/11)
+
+Parecer "Adequação neuroinclusiva e científica" dos cinco jogos do BioDesign Inclusivo. Resposta item a item: [`parecer-complementar.md`](parecer-complementar.md).
+
+| # | Decisão | Motivo | Origem |
+|---|---|---|---|
+| D22 | **Ordem das perguntas escolhida pelo adulto** ("Para adultos"): padrão *O que sinto → Onde → Quanto*; alternativa *Onde → O que sinto → Quanto* | O guia do Grupo 5 pediu uma ordem e o parecer citou a outra; o parecer também pede personalização, então as duas ficam disponíveis | Parecer + guia do Grupo 5 (decisão da equipe) |
+| D23 | **"Não consigo localizar"** na etapa Onde e **"Preciso de ajuda"** em todas as etapas, que vira a linha "Preciso de ajuda para explicar o que sinto." no cartão | Opções pedidas no parecer, com o texto sugerido por ele | Parecer, item BioSense |
+| D24 | **"Ver um exemplo"**: o app demonstra uma rodada completa antes de a criança começar, com faixa "Exemplo" e botão para parar | "Exemplo demonstrado antes de jogar" | Parecer, item 1 |
+| D25 | **Três níveis** no Descobrir: iniciante, intermediário e aprofundamento, escolhidos por quem usa e não pela idade | "Escolha de dificuldade, em vez de supor habilidades pela idade ou diagnóstico" | Parecer, item 1 |
+| D26 | Novo módulo **"Meu corpo está mudando — entendendo a menstruação"** (9 a 15 anos), ligado pelo adulto: 6 cenas com voz, esquema anatômico, bolsinha, arrastar o absorvente, ordenar a troca, "o que posso sentir" ligado ao Contar, e "quem pode me ajudar" | Proposta de novo módulo do parecer, com as 4 interações sugeridas | Parecer, item 5 |
+| D27 | Faixa etária ampliada para **até 15 anos** em toda a documentação | Público definido no parecer | Parecer, cabeçalho |
+| D28 | Critérios de teste do parecer (compreensão, instruções, acessibilidade, conforto sensorial, autonomia, faixa etária) incluídos no roteiro de testes | Usar os mesmos critérios na instituição parceira | Parecer, item 6 |
+
 ## Feedback recebido e decisões futuras
 
 | # | Feedback | Quem deu | Decisão | Feito em |
 |---|---|---|---|---|
 | F1 | | Testes cruzados | | |
-| F2 | | Revisão científica | | |
+| F2 | Parecer complementar: personalização, "não consigo localizar", ajuda do adulto, exemplo, níveis, módulo de menstruação, até 15 anos | Revisão científica (parecer) | D22–D28 | 27/11 |
 | F3 | | Instituição parceira | | |
 
 ## Comparação V1 × V2
@@ -68,4 +82,8 @@ Prints da V1: [`../prints/v1/`](../prints/v1/) · Prints da V2: [`../prints/`](.
 | Sensações | Dor, fome, sede, enjoo, frio, calor | Fome, frio, calor, dor, cansaço, coceira |
 | Respostas livres | — | Não sei / Não quero responder |
 | Cartão final | 1 sensação | Até 4 sensações, imprimível |
+| Ordem das perguntas | Fixa | Escolhida pelo adulto (2 opções) |
+| Ajuda | — | "Não consigo localizar", "Preciso de ajuda" e "Ver um exemplo" |
+| Descobrir | Um texto por sensação | 3 níveis: iniciante, intermediário, aprofundamento |
+| Módulo extra | — | "Meu corpo está mudando" (9 a 15 anos, ligado pelo adulto) |
 | Testado com | Equipe | _Colegas, professora e instituição_ |

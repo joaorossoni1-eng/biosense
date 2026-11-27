@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { criarFrases, NAO_SEI, novoItem } from '../src/js/frases.js';
+import { criarFrases, NAO_SEI, novoItem, sequencia, proximo, anterior } from '../src/js/frases.js';
 
 const ler = (nome) => JSON.parse(readFileSync(new URL(`../public/conteudo/${nome}.json`, import.meta.url), 'utf8'));
 const { sensacoes, opcoesLivres } = ler('sensacoes');
@@ -22,14 +22,14 @@ test('corpo todo', () => {
 
 test('"não sei" em todas as etapas gera frase sem inventar resposta', () => {
   const f = fraseItem({ sensacao: NAO_SEI, regiao: NAO_SEI, nivel: NAO_SEI });
-  assert.equal(f.texto, 'Eu sinto alguma coisa. Não sei o que é. Não sei onde.');
+  assert.equal(f.texto, 'Eu sinto alguma coisa. Não sei o que é. Não consigo mostrar onde.');
   assert.equal(f.nivel, 'Não sei quanto.');
   assert.equal(f.n, null);
 });
 
-test('não sei onde, mas sei o quê e quanto', () => {
+test('não consigo localizar, mas sei o quê e quanto', () => {
   const f = fraseItem({ sensacao: 'cansaco', regiao: NAO_SEI, nivel: 2 });
-  assert.equal(f.texto, 'Eu sinto cansaço. Não sei onde.');
+  assert.equal(f.texto, 'Eu sinto cansaço. Não consigo mostrar onde.');
   assert.equal(f.nivel, 'Médio');
 });
 
@@ -48,4 +48,29 @@ test('nível "não sei" acende a região com a cor de seleção (null)', () => {
 
 test('novoItem começa vazio', () => {
   assert.deepEqual(novoItem(), { sensacao: null, regiao: null, nivel: null });
+});
+
+test('"Preciso de ajuda" vira uma linha do cartão e não pinta o boneco', () => {
+  const f = fraseItem({ ajuda: true });
+  assert.equal(f.texto, 'Preciso de ajuda para explicar o que sinto.');
+  assert.deepEqual(coresDosItens([{ ajuda: true }]), {});
+});
+
+test('ordem padrão (guia do Grupo 5): o que sinto → onde → quanto', () => {
+  assert.deepEqual(sequencia('oque'), ['oque', 'onde', 'quanto']);
+  assert.equal(proximo('oque', 'oque'), 'onde');
+  assert.equal(proximo('oque', 'quanto'), 'resumo');
+  assert.equal(anterior('oque', 'oque'), null);
+});
+
+test('ordem alternativa (parecer): onde → o que sinto → quanto', () => {
+  assert.deepEqual(sequencia('onde'), ['onde', 'oque', 'quanto']);
+  assert.equal(proximo('onde', 'onde'), 'oque');
+  assert.equal(proximo('onde', 'oque'), 'quanto');
+  assert.equal(anterior('onde', 'quanto'), 'oque');
+  assert.equal(anterior('onde', 'onde'), null);
+});
+
+test('ordem desconhecida volta para o padrão', () => {
+  assert.deepEqual(sequencia('xyz'), ['oque', 'onde', 'quanto']);
 });

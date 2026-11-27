@@ -1,9 +1,13 @@
 {
-  "_sobre": "Conteúdo editável pela equipe de Biomedicina/Processos Biológicos. Textos do modo Descobrir aguardam revisão da Prof.ª Raphaela (campo revisado). Regra: não reduzir todas as sensações a um único mecanismo; sensações são subjetivas.",
+  "_sobre": "Conteúdo editável pela equipe de Biomedicina/Processos Biológicos. Textos do modo Descobrir aguardam revisão da Prof.ª Raphaela (campo revisado). Regra: não reduzir todas as sensações a um único mecanismo; sensações são subjetivas. Modo Descobrir em 3 níveis: \"texto\" (iniciante), niveis.intermediario e niveis.aprofundamento.",
   "introducao": {
     "titulo": "Como o corpo sente?",
     "texto": "O corpo tem muitos jeitos de sentir. Algumas sensações começam na pele, como frio, calor e coceira. Outras começam dentro do corpo, como fome e cansaço. Os nervos levam recados pelo corpo, e o cérebro junta esses recados e ajuda a gente a perceber o que sente. Cada pessoa sente do seu jeito.",
-    "revisado": false
+    "revisado": false,
+    "niveis": {
+      "intermediario": "Sentimos de dois jeitos. Na pele, pequenos sensores percebem frio, calor, toque, coceira e machucados. Dentro do corpo, órgãos e o sangue mandam sinais sobre fome, cansaço e como o corpo está. Os nervos levam esses sinais à medula e ao cérebro, que junta tudo e cria a sensação.",
+      "aprofundamento": "Os receptores sensoriais transformam estímulos em sinais elétricos. Os da pele (termorreceptores, nociceptores e receptores de coceira) enviam sinais pelos nervos até a medula espinhal e o cérebro. Sinais de dentro do corpo, como hormônios, o açúcar no sangue e o estômago cheio ou vazio, chegam ao tronco encefálico e ao hipotálamo. Áreas como a ínsula juntam tudo isso. Perceber o estado de dentro do corpo se chama interocepção, e ela pode ser diferente de pessoa para pessoa."
+    }
   },
   "sensacoes": [
     {
@@ -15,8 +19,15 @@
       "descobrir": {
         "titulo": "Por que a gente sente fome?",
         "texto": "O corpo usa a comida como energia. Quando a energia vai acabando, a barriga e o sangue mandam recados para o cérebro. O cérebro junta esses recados e avisa: está na hora de comer.",
-        "regioes": ["regiao_barriga", "regiao_cabeca"],
-        "revisado": false
+        "regioes": [
+          "regiao_barriga",
+          "regiao_cabeca"
+        ],
+        "revisado": false,
+        "niveis": {
+          "intermediario": "Quando o estômago fica vazio por um tempo, ele libera um hormônio chamado grelina. O cérebro também percebe quando a energia no sangue está baixando. Juntando esses sinais, o cérebro cria a sensação de fome. Depois de comer, outros sinais avisam que estamos satisfeitos.",
+          "aprofundamento": "O hipotálamo regula a fome e a saciedade. Com o estômago vazio, a grelina aumenta e estimula a fome. Durante e depois da refeição, o estômago cheio e hormônios do intestino sinalizam saciedade, e a leptina, produzida pelo tecido de gordura, informa sobre as reservas de energia. A fome é uma sensação interoceptiva: junta sinais hormonais, nervosos e de nutrientes no sangue."
+        }
       }
     },
     {
@@ -28,8 +39,16 @@
       "descobrir": {
         "titulo": "Como a gente sente frio?",
         "texto": "A pele tem pequenos sensores de temperatura. Quando está frio, eles mandam recado pelos nervos até o cérebro. Aí o corpo treme para produzir calor e a pele fica arrepiada.",
-        "regioes": ["regiao_bracos", "regiao_maos", "regiao_pes"],
-        "revisado": false
+        "regioes": [
+          "regiao_bracos",
+          "regiao_maos",
+          "regiao_pes"
+        ],
+        "revisado": false,
+        "niveis": {
+          "intermediario": "Na pele existem termorreceptores, sensores de temperatura. Com o frio, eles mandam sinais pelos nervos até o cérebro. Uma parte do cérebro chamada hipotálamo funciona como um termostato: ela faz o corpo tremer, o que produz calor, e diminui o sangue perto da pele, para o corpo perder menos calor.",
+          "aprofundamento": "Termorreceptores de frio na pele enviam sinais por nervos sensoriais até a medula e o cérebro, onde a sensação é percebida. O hipotálamo junta a temperatura da pele e a do sangue e ativa respostas: vasoconstrição periférica (menos sangue na pele), tremor muscular (produção de calor) e piloereção, o arrepio."
+        }
       }
     },
     {
@@ -41,8 +60,15 @@
       "descobrir": {
         "titulo": "O que o corpo faz com calor?",
         "texto": "A pele e o cérebro percebem quando o corpo está esquentando. Então o corpo sua. O suor molha a pele e, quando seca, ajuda o corpo a esfriar. Beber água também ajuda.",
-        "regioes": ["regiao_cabeca", "regiao_peito"],
-        "revisado": false
+        "regioes": [
+          "regiao_cabeca",
+          "regiao_peito"
+        ],
+        "revisado": false,
+        "niveis": {
+          "intermediario": "Os termorreceptores da pele e o hipotálamo percebem que o corpo está esquentando. O hipotálamo aumenta o sangue perto da pele, por isso o rosto pode ficar vermelho, e ativa o suor. Quando o suor evapora, leva calor embora e o corpo esfria.",
+          "aprofundamento": "Com o aumento da temperatura, o hipotálamo ativa a vasodilatação periférica e as glândulas sudoríparas. A evaporação do suor retira calor da pele. Como o suor faz o corpo perder água e sais, beber água ajuda a manter o equilíbrio."
+        }
       }
     },
     {
@@ -54,8 +80,16 @@
       "descobrir": {
         "titulo": "Por que a gente sente dor?",
         "texto": "A dor é um sinal de alerta. Quando alguma parte do corpo se machuca, ou pode se machucar, os nervos levam esse recado até o cérebro. Cada pessoa sente a dor do seu jeito. Contar para um adulto ajuda a cuidar.",
-        "regioes": ["regiao_cabeca", "regiao_barriga", "regiao_pernas"],
-        "revisado": false
+        "regioes": [
+          "regiao_cabeca",
+          "regiao_barriga",
+          "regiao_pernas"
+        ],
+        "revisado": false,
+        "niveis": {
+          "intermediario": "Na pele, nos músculos e nos órgãos existem nociceptores, sensores que percebem machucados ou coisas que podem machucar, como calor forte ou pressão. Eles mandam sinais pelos nervos até a medula e o cérebro, que é onde a dor é sentida. A dor é um alerta para proteger o corpo.",
+          "aprofundamento": "Os nociceptores detectam estímulos mecânicos, térmicos ou químicos que podem causar lesão. Os sinais viajam por fibras nervosas até a medula espinhal e sobem ao tálamo e ao córtex, onde a dor é percebida e localizada. A dor também é influenciada por emoções, atenção e experiências anteriores: por isso cada pessoa sente a dor do seu jeito."
+        }
       }
     },
     {
@@ -67,8 +101,16 @@
       "descobrir": {
         "titulo": "De onde vem o cansaço?",
         "texto": "O cansaço não vem de um lugar só. Depois de correr e brincar muito, os músculos ficam cansados. Quando a gente dorme pouco, o cérebro também fica cansado. Descansar e dormir ajudam o corpo a recuperar a energia.",
-        "regioes": ["regiao_bracos", "regiao_pernas", "regiao_cabeca"],
-        "revisado": false
+        "regioes": [
+          "regiao_bracos",
+          "regiao_pernas",
+          "regiao_cabeca"
+        ],
+        "revisado": false,
+        "niveis": {
+          "intermediario": "Existem tipos diferentes de cansaço. Depois de muito exercício, os músculos gastaram energia e ficam cansados. Quando ficamos muito tempo acordados, o cérebro acumula substâncias que dão sono. Dormir e descansar ajudam o corpo e o cérebro a se recuperar.",
+          "aprofundamento": "A fadiga muscular aparece quando os músculos trabalham por muito tempo e suas reservas de energia e seu equilíbrio químico se alteram. O sono tem relação com o cérebro: enquanto estamos acordados, a adenosina se acumula e aumenta a vontade de dormir, e o relógio biológico, o ritmo circadiano, também regula a hora em que sentimos sono."
+        }
       }
     },
     {
@@ -80,13 +122,38 @@
       "descobrir": {
         "titulo": "Por que a gente sente coceira?",
         "texto": "A pele tem nervos que percebem coisas como uma picada de inseto, uma etiqueta de roupa ou a pele seca. Eles mandam o recado para o cérebro, e a gente sente vontade de coçar. Se a coceira não passa, conte para um adulto.",
-        "regioes": ["regiao_bracos", "regiao_pernas"],
-        "revisado": false
+        "regioes": [
+          "regiao_bracos",
+          "regiao_pernas"
+        ],
+        "revisado": false,
+        "niveis": {
+          "intermediario": "A coceira começa na pele. Picadas de inseto, pele seca, alergias ou a etiqueta da roupa podem ativar nervos especiais da pele. Algumas células liberam histamina, uma substância que provoca coceira. O sinal vai pelos nervos até o cérebro, e sentimos vontade de coçar.",
+          "aprofundamento": "A coceira, ou prurido, é uma sensação própria, levada por fibras nervosas específicas da pele. Ela pode ser provocada pela histamina, liberada em picadas e alergias, e por outras substâncias. Coçar alivia por um momento porque gera sinais que competem com a coceira, mas pode machucar a pele."
+        }
       }
     }
   ],
   "opcoesLivres": {
-    "naoSei": { "nome": "Não sei", "fraseSensacao": "Eu sinto alguma coisa, mas não sei o quê", "fraseRegiao": "e não sei onde", "fraseNivel": "Não sei quanto." },
-    "naoQuero": { "nome": "Não quero responder", "titulo": "Tudo bem.", "texto": "Você não precisa responder agora. Pode contar quando quiser." }
+    "naoSei": {
+      "nome": "Não sei",
+      "fraseSensacao": "Eu sinto alguma coisa, mas não sei o quê",
+      "fraseRegiao": "e não sei onde",
+      "fraseNivel": "Não sei quanto."
+    },
+    "naoQuero": {
+      "nome": "Não quero responder",
+      "titulo": "Tudo bem.",
+      "texto": "Você não precisa responder agora. Pode contar quando quiser."
+    },
+    "naoConsigoLocalizar": {
+      "nome": "Não consigo localizar",
+      "fraseRegiao": "Não consigo mostrar onde."
+    },
+    "ajuda": {
+      "nome": "Preciso de ajuda",
+      "frase": "Preciso de ajuda para explicar o que sinto.",
+      "texto": "Mostre esta tela para um adulto. Vocês podem descobrir juntos."
+    }
   }
 }

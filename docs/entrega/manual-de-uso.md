@@ -65,7 +65,13 @@ As escolhas de som, movimento e boneco ficam salvas no aparelho.
 3. **Quanto?** Escolha pouco (●○○), médio (●●○) ou muito (●●●). A parte do boneco muda para a cor do nível.
 4. **Cartão final:** aparece e é falada a frase completa. Opções: ouvir de novo, **contar mais uma sensação** (até 4 no mesmo cartão), **imprimir o cartão**, começar de novo, trocar a última resposta ou saber mais.
 
-Em **todas as etapas** há **"Não sei"** e **"Não quero responder"**. Nenhuma resposta é obrigatória e não existe resposta certa.
+Em **todas as etapas** há **"Não sei"**, **"Não quero responder"** e **"Preciso de ajuda"**; na etapa Onde, "Não sei" aparece como **"Não consigo localizar"**. Nenhuma resposta é obrigatória e não existe resposta certa. Antes de começar, **"Ver um exemplo"** mostra uma rodada completa.
+
+**Para adultos (ⓘ):** escolha a **ordem das perguntas** (O que sinto → Onde → Quanto, padrão; ou Onde → O que sinto → Quanto) e ligue o módulo **"Meu corpo está mudando"** (puberdade e menstruação, 9 a 15 anos). As escolhas ficam salvas no aparelho.
+
+**Descobrir:** escolha o nível do texto: iniciante, intermediário ou aprofundamento.
+
+**Meu corpo** (só aparece se o adulto ligar): 6 partes curtas com voz e uma atividade cada. Use Voltar e Continuar; nada fica salvo. Na parte 4, o absorvente pode ser arrastado ou, para quem não arrasta, tocado (ou Enter no teclado).
 
 ## 6. Solução de problemas
 

@@ -1,0 +1,157 @@
+{
+  "_sobre": "Módulo 'Meu corpo está mudando — entendendo a menstruação' (proposta do parecer técnico complementar). Público: 9 a 15 anos, meninas autistas e outras pessoas que menstruam. Conteúdo em revisão científica: campo 'revisado' de cada cena. Regras: menstruação não é dor nem doença; sem imagens assustadoras; sem infantilizar; não pedir que a pessoa conte experiências íntimas; nada é salvo.",
+  "titulo": "Meu corpo está mudando",
+  "subtitulo": "Entendendo a menstruação",
+  "cenas": [
+    {
+      "id": "muda",
+      "titulo": "Meu corpo muda",
+      "textos": [
+        "Em algum momento entre os 8 e os 13 anos, mais ou menos, o corpo começa a mudar. Essa fase se chama puberdade.",
+        "Cada pessoa tem o seu ritmo. Mudar antes ou depois das colegas é normal."
+      ],
+      "interacao": {
+        "tipo": "cartoes",
+        "instrucao": "Toque em cada cartão para ouvir.",
+        "itens": [
+          { "id": "crescer", "nome": "Crescer", "fala": "O corpo cresce, às vezes bem rápido." },
+          { "id": "mamas", "nome": "Mamas", "fala": "As mamas começam a crescer. Podem ficar sensíveis." },
+          { "id": "pelos", "nome": "Pelos", "fala": "Aparecem pelos nas axilas e na região íntima." },
+          { "id": "menstruacao", "nome": "Menstruação", "fala": "Um tempo depois, vem a primeira menstruação." }
+        ]
+      },
+      "revisado": false
+    },
+    {
+      "id": "oque-e",
+      "titulo": "O que é a menstruação",
+      "textos": [
+        "A menstruação não é um machucado e não é uma doença. É uma parte de como o corpo funciona."
+      ],
+      "interacao": {
+        "tipo": "passos",
+        "instrucao": "Toque em \"Próximo\" para ver cada parte.",
+        "partes": [
+          { "id": "ovarios", "nome": "Ovários", "fala": "Os ovários guardam os óvulos." },
+          { "id": "utero", "nome": "Útero", "fala": "O útero é um órgão oco, do tamanho de um punho fechado." },
+          { "id": "endometrio", "nome": "Endométrio", "fala": "O endométrio é a camada de dentro do útero." },
+          { "id": "vagina", "nome": "Vagina", "fala": "A vagina é o canal que liga o útero à parte de fora do corpo." }
+        ],
+        "passos": [
+          { "texto": "Todo mês, mais ou menos, o endométrio fica mais grosso.", "destaque": "endometrio" },
+          { "texto": "Se não acontece uma gravidez, parte do endométrio se solta.", "destaque": "endometrio" },
+          { "texto": "Ele sai do corpo com um pouco de sangue, pela vagina. Isso é a menstruação.", "destaque": "vagina" },
+          { "texto": "A menstruação dura alguns dias, em geral de 3 a 7, e volta mais ou menos uma vez por mês. Nos primeiros anos, ela pode não vir todo mês certinho.", "destaque": "utero" }
+        ]
+      },
+      "revisado": false
+    },
+    {
+      "id": "preparar",
+      "titulo": "Como me preparar",
+      "textos": [
+        "Antes da primeira menstruação, pode aparecer um líquido branco ou transparente na calcinha. É um sinal comum.",
+        "É bom saber onde fica o banheiro e quem pode ajudar na escola."
+      ],
+      "interacao": {
+        "tipo": "bolsinha",
+        "instrucao": "Monte a sua bolsinha: toque no que leva.",
+        "itens": [
+          { "id": "absorvente", "nome": "Absorvente", "vai": true, "resposta": "Isso. O absorvente vai na bolsinha." },
+          { "id": "calcinha", "nome": "Calcinha reserva", "vai": true, "resposta": "Boa. Uma calcinha reserva ajuda se sujar." },
+          { "id": "saquinho", "nome": "Saquinho ou papel", "vai": true, "resposta": "Isso. Serve para embrulhar o absorvente usado." },
+          { "id": "lenco", "nome": "Lenço umedecido", "vai": "opcional", "resposta": "Também pode ir, se você gostar." },
+          { "id": "bola", "nome": "Bola", "vai": false, "resposta": "A bola não ajuda na menstruação. Vamos tentar de outro jeito." },
+          { "id": "lapis", "nome": "Lápis de cor", "vai": false, "resposta": "O lápis não precisa ir na bolsinha. Vamos tentar de outro jeito." }
+        ],
+        "produtos": {
+          "titulo": "Existem tipos diferentes",
+          "texto": "Escolha o que for mais confortável. Textura, tamanho e cheiro importam: se o cheiro incomoda, prefira sem perfume.",
+          "itens": ["Absorvente descartável", "Absorvente de pano", "Calcinha absorvente"]
+        }
+      },
+      "revisado": false
+    },
+    {
+      "id": "trocar",
+      "titulo": "Como trocar o absorvente",
+      "textos": [
+        "Troque o absorvente algumas vezes por dia, sempre que estiver cheio ou incomodando."
+      ],
+      "interacao": {
+        "tipo": "troca",
+        "instrucaoArrastar": "Arraste o absorvente até a calcinha.",
+        "instrucaoOrdem": "Agora toque nos passos na ordem certa.",
+        "passos": [
+          "Lavar as mãos",
+          "Tirar o absorvente usado",
+          "Enrolar e embrulhar no papel",
+          "Jogar no lixo, não no vaso sanitário",
+          "Colocar o absorvente novo na calcinha",
+          "Lavar as mãos de novo"
+        ],
+        "dicaErro": "Vamos tentar de outro jeito. Qual vem depois de"
+      },
+      "revisado": false
+    },
+    {
+      "id": "sentir",
+      "titulo": "O que posso sentir",
+      "textos": [
+        "Nem todas as pessoas sentem o mesmo. Algumas quase não sentem nada."
+      ],
+      "interacao": {
+        "tipo": "grupos",
+        "instrucao": "Toque para ouvir.",
+        "grupos": [
+          {
+            "titulo": "No corpo",
+            "itens": [
+              { "nome": "Cólica", "fala": "Cólica é uma dor ou aperto na barriga, embaixo do umbigo." },
+              { "nome": "Cansaço", "fala": "Algumas pessoas ficam mais cansadas nesses dias." },
+              { "nome": "Mamas sensíveis", "fala": "As mamas podem ficar doloridas ao toque." },
+              { "nome": "Sensibilidade", "fala": "Texturas, cheiros e barulhos podem incomodar mais." }
+            ]
+          },
+          {
+            "titulo": "Nos sentimentos",
+            "itens": [
+              { "nome": "Humor diferente", "fala": "Algumas pessoas ficam mais irritadas ou tristes antes ou durante a menstruação. Isso passa." }
+            ]
+          }
+        ],
+        "ajuda": {
+          "titulo": "O que pode ajudar",
+          "itens": ["Bolsa morna na barriga", "Descansar", "Beber água", "Avisar um adulto"]
+        },
+        "contar": { "rotulo": "Contar uma cólica no BioSense", "sensacao": "dor", "regiao": "regiao_barriga" }
+      },
+      "revisado": false
+    },
+    {
+      "id": "seguranca",
+      "titulo": "Autonomia e segurança",
+      "textos": [
+        "Menstruar não impede de estudar, brincar ou praticar esportes."
+      ],
+      "interacao": {
+        "tipo": "seguranca",
+        "frases": ["Posso pedir ajuda.", "Meu corpo merece privacidade.", "Posso dizer “não” quando não quero que me toquem."],
+        "pergunta": "Quem pode me ajudar?",
+        "pessoas": [
+          { "nome": "Mãe, pai ou responsável" },
+          { "nome": "Uma professora de confiança" },
+          { "nome": "A enfermaria da escola" },
+          { "nome": "Uma médica ou um médico" }
+        ],
+        "resposta": "Boa escolha. Você pode combinar com essa pessoa como pedir ajuda.",
+        "alerta": "Procure um profissional de saúde se a dor for muito forte, se o sangramento for muito intenso ou se algo preocupar você."
+      },
+      "revisado": false
+    }
+  ],
+  "final": {
+    "titulo": "Você chegou ao fim",
+    "texto": "Você pode rever qualquer parte quando quiser."
+  }
+}
