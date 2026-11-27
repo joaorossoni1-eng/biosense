@@ -1,7 +1,7 @@
 import '../css/estilo.css';
 import { Boneco, PELES } from './boneco.js';
 import { ICONES, ICONES_UI, bolinhas, miniBoneco } from './icones.js';
-import { falar, parar, ligarSom, somLigado } from './voz.js';
+import { falar, parar, ligarSom, somLigado, diagnosticoVoz } from './voz.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 
@@ -59,6 +59,12 @@ btnSom.onclick = () => { ligarSom(!somLigado()); pintarAjustes(); salvarAjustes(
 btnMov.onclick = () => { boneco.movimento = !boneco.movimento; pintarAjustes(); salvarAjustes(); };
 $('#btn-info').innerHTML = ICONES_UI.info;
 $('#btn-info').onclick = () => { parar(); $('#dlg-info').showModal(); };
+$('#btn-testar-som').onclick = () => {
+  if (!somLigado()) { ligarSom(true); pintarAjustes(); salvarAjustes(); }
+  const d = diagnosticoVoz();
+  $('#diag-som').textContent = d.texto;
+  falar('Olá! Eu sou o BioSense. Se você está me ouvindo, o som está funcionando.');
+};
 $('#girar-esq').innerHTML = ICONES_UI.esquerda;
 $('#girar-dir').innerHTML = ICONES_UI.direita;
 $('#girar-esq').onclick = () => boneco.girar(-Math.PI / 2);

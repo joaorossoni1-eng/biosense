@@ -262,3 +262,6 @@ kbd { font-family: inherit; background: var(--bs-areia-2); padding: 1px 6px; bor
   .rotulo::after { content: " — BioSense"; }
   .cartao-resumo { break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+.teste-som { display: flex; flex-direction: column; gap: 6px; margin: 12px 0; padding: 12px; background: var(--bs-areia); border-radius: 16px; }
+.teste-som .botao { align-self: flex-start; }
