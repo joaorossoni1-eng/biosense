@@ -41,6 +41,8 @@ Histórico das decisões de projeto: o que mudou, por quê e com base em qual fe
 | D16 | Tela "Como o corpo sente?" e textos reescritos: pele, nervos e cérebro, **com mecanismos diferentes** por sensação | Evitar reduzir todas as sensações a um único mecanismo | Guia do Grupo 5 |
 | D17 | Aviso explícito: **não usar para diagnóstico, triagem ou avaliação de dor sem mediação profissional** | Ponto de atenção para validação científica | Guia do Grupo 5 |
 | D18 | No celular, seletor de aparência movido para baixo | Cobria o rosto do boneco | Teste interno |
+| D19 | Voz: preferir a voz instalada no aparelho e repetir com ela se a voz online falhar; botão "Testar som" | Sem som no Microsoft Edge | Teste da equipe (27/11) |
+| D20 | Lógica do cartão separada em `frases.js` + 15 testes automáticos rodando antes de cada publicação | Qualidade técnica e evitar regressões ao editar o conteúdo | Critérios do Checkpoint 2 |
 
 ## Feedback recebido e decisões futuras
 

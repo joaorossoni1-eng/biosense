@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="#produto-v2">Produto</a> ·
+  <a href="#evolução-desde-o-checkpoint-1">Evolução</a> ·
   <a href="#como-executar">Como executar</a> ·
   <a href="#1-descrição-do-problema">Problema</a> ·
   <a href="#2-proposta-de-solução-tecnológica">Solução</a> ·
@@ -30,8 +31,7 @@
 | Etapa | Período | Situação |
 |---|---|---|
 | Checkpoint 1 — Ideação | 19/10 a 23/10 | ✅ Entregue |
-| Checkpoint 2 — Protótipo V1 | 09/11 a 13/11 | ✅ Entregue |
-| **Redesign e V2** | 23/11 a 27/11 | ✅ V2 ajustada ao guia do Grupo 5 + entrega mínima do grupo |
+| **Checkpoint 2 — Protótipo e evolução** | 09/11 a 27/11 | ✅ Protótipo V2 funcional, publicado, testado e com vídeo |
 | Visita à instituição | 28/11 a 04/12 | ⏳ Validar pictogramas, linguagem e escala com os profissionais |
 | BioDesign Day / Apresentação final | 07/12 e 08/12 | ⏳ |
 
@@ -98,6 +98,40 @@ Checklist completo: [`docs/grupo5/checklist-acessibilidade.md`](docs/grupo5/chec
 
 ---
 
+## Evolução desde o Checkpoint 1
+
+| No Checkpoint 1 (proposta) | No Checkpoint 2 (entregue) |
+|---|---|
+| Ideia de um boneco 3D para comunicar sensações | **Protótipo funcionando e publicado**, instalável e offline |
+| Fluxo planejado: onde → o quê → quanto | Fluxo **o que sinto → onde → quanto → cartão**, com toque direto no boneco 3D |
+| 6 sensações provisórias (com sede e enjoo) | 6 sensações do guia do grupo: **fome, frio, calor, dor, cansaço, coceira** |
+| Uma sensação por vez | **Mais de uma sensação** no mesmo cartão (até 4), **imprimível** |
+| Boneco único | **Menino e menina** + **4 tons de pele** |
+| — | **"Não sei"** e **"Não quero responder"** em todas as etapas |
+| Modo Descobrir previsto | Modo Descobrir com introdução **pele, nervos e cérebro** e mecanismos diferentes por sensação |
+| Identidade visual | Identidade aplicada no app (cores, fontes, pictogramas próprios) |
+| — | **15 testes automáticos** rodando antes de cada publicação |
+| — | Vídeo de demonstração narrado, documentação de entrega e ficha científica |
+
+### Retornos dos professores incorporados
+
+O **guia de trabalho do Grupo 5** (Prof.ª Raphaela Pascarelli e Prof. Hercules Ramos) pediu ajustes, e todos entraram na V2:
+
+| Retorno | Como foi atendido |
+|---|---|
+| Roteiro em três passos: "O que sinto?" → "Onde?" → "Quanto?" | Ordem do fluxo trocada |
+| Sensações sugeridas: fome, frio, calor, dor, cansaço, coceira | Lista adotada; pictogramas novos para cansaço e coceira |
+| Permitir "não sei", "não quero responder" e mais de uma sensação | Implementado em todas as etapas, com tela acolhedora e cartão com até 4 sensações |
+| Sensações são subjetivas: não impor resposta certa | Nenhuma resposta é obrigatória; o app não interpreta nem corrige |
+| Explicação simples sobre pele, nervos e cérebro, sem mecanismo único | Tela "Como o corpo sente?" e textos reescritos (verificado por teste automático) |
+| Não usar para diagnóstico, triagem ou avaliação de dor sem mediação | Aviso na tela "Para adultos", no guia pedagógico e na ficha científica |
+| Boneco 3D inclusivo e selecionável | Menino/menina + 4 tons de pele |
+| Cartão visual final | Cartão na tela + impressão |
+
+Todas as decisões, com motivo e origem: [`docs/entrega/registro-evolucao.md`](docs/entrega/registro-evolucao.md) (D1–D18). Prints da V1 em [`docs/prints/v1/`](docs/prints/v1/).
+
+---
+
 ## Entrega mínima do Grupo 5
 
 | Item exigido | Documento |
@@ -143,10 +177,26 @@ Abra o endereço que aparecer no terminal (normalmente `http://localhost:5173`).
 | `npm run dev` | Servidor de desenvolvimento, recarrega a cada alteração |
 | `npm run build` | Gera a versão final em `dist/` |
 | `npm run preview` | Abre a versão final localmente (com modo offline ativo) |
+| `npm test` | Roda os 15 testes automáticos (conteúdo e lógica do cartão) |
 
 **Publicação:** a cada `push` na branch `main`, o GitHub Actions ([`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)) gera o build e publica no GitHub Pages. Na primeira vez, ative em **Settings → Pages → Source: GitHub Actions**.
 
 **Editar o conteúdo sem programar:** textos, frases e cores da escala ficam em [`public/conteudo/`](public/conteudo/). Para trocar a explicação da fome, por exemplo, edite `sensacoes.json` e faça o commit.
+
+### Arquitetura do código
+
+```
+index.html ──► src/js/main.js ──────── estado do fluxo, telas, eventos (Contar e Descobrir)
+                 ├── frases.js ─────── lógica pura: frase do cartão, cores por nível  ◄── testada
+                 ├── boneco.js ─────── cena Three.js: bonecos, 8 regiões, toque (raycasting), GLB
+                 ├── voz.js ────────── fala: arquivo gravado → voz do aparelho (com proteções p/ Edge/Chrome)
+                 └── icones.js ─────── pictogramas SVG, bolinhas da escala, mini-boneco
+               public/conteudo/*.json ─ sensações, regiões, escala e textos (editáveis sem programar)
+```
+
+**Dados:** não há backend nem dados de usuário. O conteúdo vem de arquivos JSON em `public/conteudo/` (os "dados" do app), e as respostas da criança ficam só na memória da página e somem ao fechar. Apenas as preferências de som, movimento e aparência do boneco ficam no aparelho.
+
+**Testes:** `tests/conteudo.test.js` confere se o conteúdo está completo e coerente com o boneco 3D (ids das regiões, pictogramas, 6 sensações, escala); `tests/frases.test.js` testa a montagem do cartão, inclusive "não sei" e mais de uma sensação. O GitHub Actions roda `npm test` antes de publicar: se um teste falhar, o site não é atualizado.
 
 ### Tecnologias utilizadas
 
@@ -155,10 +205,11 @@ Abra o endereço que aparecer no terminal (normalmente `http://localhost:5173`).
 | Three.js | 0.170 | Cena 3D, iluminação, giro do boneco (OrbitControls), toque nas regiões (Raycaster), carregamento de GLB (GLTFLoader) |
 | Vite | 6 | Servidor de desenvolvimento e build |
 | JavaScript (ES2022), HTML, CSS | — | Interface, sem framework |
-| Web Speech API | — | Voz em pt-BR (provisória) |
+| Web Speech API | — | Voz em pt-BR do aparelho (prefere a voz instalada; funciona offline) |
 | Service Worker + Web App Manifest | — | PWA e uso offline |
 | Lexend e Atkinson Hyperlegible | OFL | Tipografia, incluída no projeto para funcionar offline |
-| GitHub Actions + GitHub Pages | — | Publicação automática |
+| node:test (Node.js) | 18+ | Testes automáticos, sem dependências extras |
+| GitHub Actions + GitHub Pages | — | Testes + publicação automática |
 | Blender → glTF/GLB | — | Modelo final do boneco (V2) |
 
 ---
@@ -232,13 +283,16 @@ O BioSense **não diagnostica** nem substitui profissionais de saúde. É um **a
 O BioSense é uma **aplicação web em 3D** com um boneco amigável que a criança gira e toca. A comunicação de uma sensação acontece em **três perguntas curtas, sempre na mesma ordem**:
 
 ```
-1. ONDE?   →  a criança toca a parte do corpo no boneco 3D (a região acende devagar)
-2. O QUÊ?  →  escolhe um pictograma de sensação (com áudio)
-3. QUANTO? →  escolhe a intensidade em 3 níveis: pouco · médio · muito
+1. O QUE SINTO? →  escolhe um pictograma de sensação (com áudio)
+2. ONDE?        →  toca a parte do corpo no boneco 3D (a região acende devagar)
+3. QUANTO?      →  escolhe a intensidade em 3 níveis: pouco · médio · muito
+   (em todas as etapas: "Não sei" e "Não quero responder")
         ↓
-RESUMO: o boneco mostra a sensação no lugar certo e uma voz diz a frase completa
-        "Eu sinto dor na barriga. Muito."  → a criança pode mostrar ao adulto
+CARTÃO: o boneco mostra cada sensação no lugar certo e uma voz diz a frase completa
+        "Eu sinto dor na barriga. Muito."  → a criança mostra ou imprime para o adulto
 ```
+
+> Ordem atualizada na V2, seguindo o guia do Grupo 5. Na proposta do Checkpoint 1 o fluxo começava por "Onde?".
 
 Além do modo **Contar** (comunicação), o produto terá um modo **Descobrir** com explicações curtas e cientificamente revisadas: *por que a gente sente fome?*, *o que o corpo faz quando sente frio?*. É aqui que entram os conteúdos de fisiologia de Processos Biológicos.
 
@@ -372,6 +426,7 @@ biosense/
 ├── src/
 │   ├── js/
 │   │   ├── main.js              ← fluxo o que sinto → onde → quanto → cartão e modo Descobrir
+│   │   ├── frases.js            ← lógica pura do cartão (testada)
 │   │   ├── boneco.js            ← cena 3D, boneco, regiões tocáveis, carregamento do GLB
 │   │   ├── voz.js               ← áudio: arquivo gravado ou voz do navegador
 │   │   └── icones.js            ← pictogramas, bolinhas da escala e mini-boneco
@@ -394,22 +449,21 @@ biosense/
 │   ├── modelo-blender.md        ← como exportar o boneco do Blender
 │   ├── roteiro-video.md         ← roteiro do vídeo de demonstração
 │   └── como-contribuir.md       ← fluxo de commits da equipe
-└── .github/workflows/deploy.yml ← publicação no GitHub Pages
+├── tests/                       ← testes automáticos (npm test)
+└── .github/workflows/deploy.yml ← testes + publicação no GitHub Pages
 ```
 
-### Próximos passos (rumo à V2)
+### Próximos passos
 
-- [x] Estrutura do projeto (Vite + Three.js) e fluxo principal funcionando
-- [x] Bonecos com as 8 regiões tocáveis e opção "corpo todo"
-- [x] Controles de som e movimento, teclado e modo offline
-- [x] Escolha entre boneco menino e menina
+- [x] Protótipo funcional com fluxo completo, publicado e offline
+- [x] V2 com os retornos do guia do Grupo 5
+- [x] Testes automáticos e publicação contínua
+- [x] Vídeo de demonstração
+- [x] Pacote de entrega e entrega mínima do grupo (rascunhos)
+- [ ] Revisão científica dos textos pela Prof.ª Raphaela
+- [ ] Visita à instituição parceira: validar pictogramas, linguagem e escala com os profissionais
 - [ ] Modelos finais no Blender (`public/modelos/boneco-menino.glb` e `boneco-menina.glb`)
-- [ ] Narração gravada pela equipe (`public/audio/`)
-- [ ] Revisão científica dos textos do modo Descobrir
-- [ ] Testes cruzados com outros grupos (16/11 a 19/11) e relatório de melhorias
-- [x] Guia pedagógico, manual de uso, ficha técnica e registro da evolução (rascunhos)
-- [x] Roteiro de testes cruzados e roteiro do pitch
-- [ ] Feedback da instituição parceira
+- [ ] Ajustes pós-visita e apresentação no BioDesign Day (07 e 08/12)
 
 ---
 

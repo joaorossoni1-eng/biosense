@@ -2,6 +2,7 @@ import '../css/estilo.css';
 import { Boneco, PELES } from './boneco.js';
 import { ICONES, ICONES_UI, bolinhas, miniBoneco } from './icones.js';
 import { falar, parar, ligarSom, somLigado, diagnosticoVoz } from './voz.js';
+import { criarFrases, NAO_SEI, MAX_ITENS, novoItem } from './frases.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 
@@ -14,14 +15,11 @@ const [conteudoSens, { regioes }, { niveis }] = await Promise.all([
   carregar('sensacoes'), carregar('regioes'), carregar('escala')
 ]);
 const { sensacoes, introducao, opcoesLivres } = conteudoSens;
-const NAO_SEI = 'naosei';
 const LIVRE = opcoesLivres;
-const porId = (lista, id, campo = 'id') => lista.find((x) => x[campo] === id);
-const MAX_ITENS = 4;
+const { porId, sens, reg, niv, fraseItem, coresDosItens } = criarFrases({ sensacoes, regioes, niveis, opcoesLivres });
 
 // ---------- estado ----------
 // Nada disso é salvo: some ao fechar a página.
-const novoItem = () => ({ sensacao: null, regiao: null, nivel: null });
 const estado = { modo: 'contar', passo: 'oque', atual: novoItem(), itens: [], descobrir: null };
 const PASSOS = [
   { id: 'oque', rotulo: 'O que sinto?' },
@@ -116,19 +114,7 @@ function trocarModo(modo) {
 }
 
 // ---------- textos ----------
-const sens = (id) => (id === NAO_SEI ? { nome: LIVRE.naoSei.nome, icone: 'naosei' } : porId(sensacoes, id));
-const reg = (id) => (id === NAO_SEI ? { nome: LIVRE.naoSei.nome } : porId(regioes, id));
-const niv = (n) => (n === NAO_SEI ? null : porId(niveis, n, 'nivel'));
-
-function fraseItem(it) {
-  const s = porId(sensacoes, it.sensacao);
-  const r = it.regiao && it.regiao !== NAO_SEI ? porId(regioes, it.regiao) : null;
-  let texto = (s ? s.frase : 'Eu sinto alguma coisa') + (r ? ` ${r.frase}` : '') + '.';
-  if (!s) texto += ' Não sei o que é.';
-  if (it.regiao === NAO_SEI) texto += ' Não sei onde.';
-  const n = niv(it.nivel);
-  return { texto, nivel: n ? n.nome : LIVRE.naoSei.fraseNivel, n };
-}
+// sens, reg, niv, fraseItem e coresDosItens vêm de frases.js
 
 function perguntaFalada() {
   return { oque: 'O que você sente?', onde: 'Onde você sente?', quanto: 'Quanto você sente?' }[estado.passo];
@@ -188,16 +174,6 @@ function falarResumo() {
     const f = fraseItem(it);
     return [{ texto: f.texto }, { texto: f.n ? f.n.frase : f.nivel, audio: f.n?.audio }];
   }));
-}
-
-// cores do boneco no resumo: cada região na cor do seu nível
-function coresDosItens(itens) {
-  const cores = {};
-  for (const it of itens) {
-    if (!it.regiao || it.regiao === NAO_SEI) continue;
-    cores[it.regiao] = niv(it.nivel)?.cor || null;
-  }
-  return cores;
 }
 
 // ---------- render ----------
