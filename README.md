@@ -21,7 +21,7 @@
 
 <p align="center">
   <a href="https://joaorossoni1-eng.github.io/biosense/"><strong>▶ Abrir o protótipo</strong></a> ·
-  <a href="https://youtu.be/i5QOPoJqWgQ"><strong>🎬 Vídeo de demonstração</strong></a>
+  <a href="https://youtu.be/9odIDE7xhOQ"><strong>🎬 Vídeo de demonstração</strong></a>
 </p>
 
 ---
@@ -55,9 +55,9 @@ O BioSense é uma aplicação web em 3D. A criança escolhe o boneco e conta o q
 
 ### Vídeo de demonstração
 
-[![Vídeo de demonstração do BioSense](https://img.youtube.com/vi/i5QOPoJqWgQ/hqdefault.jpg)](https://youtu.be/i5QOPoJqWgQ)
+[![Vídeo de demonstração do BioSense](https://img.youtube.com/vi/9odIDE7xhOQ/hqdefault.jpg)](https://youtu.be/9odIDE7xhOQ)
 
-2min35, com narração e legendas: escolha do boneco, o que sinto → onde → quanto, cartão com mais de uma sensação, "não sei" / "não quero responder", modo Descobrir, controles e versão de celular. [Roteiro](docs/roteiro-video.md).
+2min51, com narração e legendas, mostrando os bonecos do Blender: escolha do boneco, o que sinto → onde → quanto, cartão com mais de uma sensação, "não sei" / "não quero responder", modo Descobrir, controles e versão de celular. [Roteiro](docs/roteiro-video.md).
 
 ### Prints
 
