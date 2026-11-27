@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://joaorossoni1-eng.github.io/biosense/"><strong>▶ Abrir o protótipo</strong></a> ·
-  <a href="LINK_DO_VIDEO"><strong>🎬 Vídeo de demonstração</strong></a>
+  <a href="https://youtu.be/i5QOPoJqWgQ"><strong>🎬 Vídeo de demonstração</strong></a>
 </p>
 
 ---
@@ -52,6 +52,12 @@ O BioSense é uma aplicação web em 3D. A criança escolhe o boneco e conta o q
 | **Modo Descobrir** | "Como o corpo sente?" (pele, nervos e cérebro) + uma explicação por sensação, sem reduzir tudo a um único mecanismo |
 
 > **O BioSense não é ferramenta de diagnóstico, triagem clínica ou avaliação de dor.** É um apoio à comunicação, sempre com mediação de um adulto.
+
+### Vídeo de demonstração
+
+[![Vídeo de demonstração do BioSense](https://img.youtube.com/vi/i5QOPoJqWgQ/hqdefault.jpg)](https://youtu.be/i5QOPoJqWgQ)
+
+2min35, com narração e legendas: escolha do boneco, o que sinto → onde → quanto, cartão com mais de uma sensação, "não sei" / "não quero responder", modo Descobrir, controles e versão de celular. [Roteiro](docs/roteiro-video.md).
 
 ### Prints
 

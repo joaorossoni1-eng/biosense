@@ -13,4 +13,4 @@ Duração sugerida: **1min30 a 2min**. Gravar a tela do navegador (OBS, Xbox Gam
 | 1:30–1:45 | "Saber mais sobre dor" → modo Descobrir | "No modo Descobrir, a criança aprende sobre o próprio corpo, com textos revisados pela equipe de Processos Biológicos." |
 | 1:45–2:00 | Desligar som e movimento nos botões do topo; abrir no celular | "Tem controle de som e de movimento, funciona no celular, no tablet e sem internet, e não salva nenhum dado da criança." |
 
-Depois de gravar, suba o vídeo no YouTube (como **não listado**) ou no Google Drive com link aberto, e cole o link no README, na seção "Vídeo de demonstração".
+**Vídeo publicado:** https://youtu.be/i5QOPoJqWgQ (2min35). Gravado com o protótipo real; narração com voz neural pt-BR (Microsoft Francisca) e legendas na tela.
