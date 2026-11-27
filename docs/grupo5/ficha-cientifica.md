@@ -17,6 +17,33 @@
 4. **Interocepção** é a percepção do estado interno do corpo (fome, sede, cansaço, batimentos). Pode variar entre pessoas.
 5. **Sensações são subjetivas:** a mesma situação pode ser sentida com intensidades diferentes por pessoas diferentes. Não existe resposta "certa".
 
+## Sequência do processo (a validar com a Prof.ª Raphaela)
+
+Não existe um caminho único para todas as sensações. O BioSense trabalha com **duas sequências**:
+
+**A. Sensações que começam na pele** — frio, calor, coceira e parte da dor
+
+| # | Versão técnica | Versão para a criança |
+|---|---|---|
+| 1 | Estímulo: temperatura, lesão, picada, substância irritante | Algo acontece com o corpo |
+| 2 | Receptores da pele detectam o estímulo (termorreceptores, nociceptores, receptores de prurido) | Sensores da pele percebem |
+| 3 | Fibras nervosas sensoriais conduzem o sinal até a medula espinhal | Os nervos levam o recado |
+| 4 | O sinal sobe pela medula e pelo tálamo até o córtex somatossensorial | O recado chega ao cérebro |
+| 5 | O cérebro interpreta **o quê**, **onde** e **quanto** | O cérebro ajuda a gente a perceber o que sente |
+| 6 | Respostas do corpo: tremor e arrepio no frio, suor no calor, retirar a mão na dor | O corpo reage |
+
+**B. Sensações que começam dentro do corpo (interocepção)** — fome, cansaço, parte da dor (ex.: barriga)
+
+| # | Versão técnica | Versão para a criança |
+|---|---|---|
+| 1 | Mudança no estado interno: estômago vazio, menos energia disponível, esforço muscular, falta de sono | O corpo muda por dentro |
+| 2 | Sinais químicos e nervosos: hormônios da fome, nível de açúcar no sangue, sinais dos músculos, acúmulo de substâncias do sono no cérebro | O corpo manda recados pelo sangue e pelos nervos |
+| 3 | Sinais chegam ao tronco encefálico e ao hipotálamo (regulação) | Partes do cérebro recebem os recados |
+| 4 | Áreas como a ínsula integram os sinais e geram a percepção | O cérebro junta os recados |
+| 5 | Comportamento: comer, descansar, dormir, pedir ajuda | A gente sente e pode contar ou se cuidar |
+
+O app usa só a **versão para a criança** (tela "Como o corpo sente?" e modo Descobrir). A versão técnica serve para a equipe e para a validação.
+
 ## Sequência de telas e interações
 
 Escolha do boneco (menino/menina, 4 tons de pele) → **1. O que sinto?** (6 sensações + Não sei + Não quero responder) → **2. Onde?** (toque no boneco ou 8 regiões + corpo todo + Não sei + Não quero) → **3. Quanto?** (pouco, médio, muito + Não sei + Não quero) → **Cartão final** falado, com opção de **contar mais uma sensação** (até 4) e **imprimir**. Modo **Descobrir**: "Como o corpo sente?" + 1 explicação por sensação. Detalhes em [`storyboard.md`](storyboard.md).
@@ -58,7 +85,8 @@ Lista completa em [`referencias.md`](referencias.md). Pictogramas, bonecos e tex
 1. **(Raphaela)** As 6 sensações estão adequadas? Trocamos sede e enjoo (V1) por cansaço e coceira, seguindo o guia.
 2. **(Raphaela)** As explicações do modo Descobrir simplificam sem induzir erro, especialmente fome e cansaço?
 3. **(Raphaela)** "Garganta" e "peito" são adequados como regiões, ou melhor "pescoço" e "tórax/peito"?
-4. **(Raphaela)** Vale incluir sensações agradáveis (ex.: "calma", "bem") para não associar o corpo só a desconforto?
-5. **(Hercules)** O boneco provisório (gerado em código) atende à V2, ou devemos priorizar o modelo do Blender?
-6. **(Hercules)** Limite técnico: até 4 sensações no mesmo cartão é suficiente?
-7. **(Ambos)** Qual instituição parceira, quais dispositivos ela usa e a visita será dia 28/11?
+4. **(Raphaela)** As costas devem ser uma região própria? Hoje costas altas contam como peito e lombar como barriga.
+5. **(Raphaela)** Vale incluir sensações agradáveis (ex.: "calma", "bem") para não associar o corpo só a desconforto?
+6. **(Hercules)** O boneco provisório (gerado em código) atende à V2, ou devemos priorizar o modelo do Blender?
+7. **(Hercules)** Limite técnico: até 4 sensações no mesmo cartão é suficiente?
+8. **(Ambos)** Qual instituição parceira, quais dispositivos ela usa e a visita será dia 28/11?

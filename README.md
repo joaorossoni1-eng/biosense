@@ -132,7 +132,20 @@ Todas as decisões, com motivo e origem: [`docs/entrega/registro-evolucao.md`](d
 
 ---
 
-## Entrega mínima do Grupo 5
+## Entregas de Biomedicina (Grupo 5)
+
+Índice completo das 6 entregas pedidas a todos os grupos e da entrega mínima do Grupo 5: [`docs/grupo5/`](docs/grupo5/README.md).
+
+| Entrega do guia | Documento |
+|---|---|
+| 1. Ficha do público e da necessidade | [`ficha-cientifica.md`](docs/grupo5/ficha-cientifica.md) |
+| 2. Conteúdo científico (mensagens, sequência do processo, glossário, referências) | [`ficha-cientifica.md`](docs/grupo5/ficha-cientifica.md) · [`glossario.md`](docs/grupo5/glossario.md) · [`referencias.md`](docs/grupo5/referencias.md) |
+| 3. Roteiro de telas e storyboard | [`storyboard.md`](docs/grupo5/storyboard.md) |
+| 4. Orientações de acessibilidade | [`checklist-acessibilidade.md`](docs/grupo5/checklist-acessibilidade.md) |
+| 5. Pacote para Tecnologia (mapa anatômico, regras, critérios de aceite) | [`pacote-tecnologia.md`](docs/grupo5/pacote-tecnologia.md) |
+| 6. Teste e revisão da V1 | [`revisao-v1.md`](docs/grupo5/revisao-v1.md) |
+
+### Entrega mínima do Grupo 5
 
 | Item exigido | Documento |
 |---|---|
@@ -440,7 +453,7 @@ biosense/
 │   └── sw.js                    ← modo offline
 ├── assets/identidade/           ← logo, símbolo e paleta
 ├── docs/
-│   ├── grupo5/                  ← ficha científica, storyboard, glossário, falas, referências, 3D, acessibilidade
+│   ├── grupo5/                  ← 6 entregas de Biomedicina: ficha, storyboard, glossário, falas, referências, 3D, acessibilidade, pacote p/ Tecnologia, revisão V1
 │   ├── entrega/                 ← guia pedagógico, manual, ficha técnica, registro da evolução
 │   ├── testes/                  ← roteiro e relatório dos testes cruzados
 │   ├── apresentacao/            ← roteiro do pitch e do vídeo final
