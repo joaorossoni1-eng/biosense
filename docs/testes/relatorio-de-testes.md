@@ -9,7 +9,7 @@
 | Período | __/11 a __/11/2026 |
 | Testadores | _N_ colegas de _N_ grupos + revisão científica |
 | Aparelhos | _ex.: 2 tablets Android, 1 iPhone, 2 notebooks_ |
-| Responsável pelo registro | Fernanda Goveia |
+| Responsável pelo registro | Fernanda Gouveia |
 
 ## Resultado por tarefa
 

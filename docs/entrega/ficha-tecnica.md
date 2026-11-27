@@ -18,9 +18,9 @@
 
 | Nome | RA | Papel |
 |---|---|---|
-| Jessica Caporal | _preencher_ | Curadoria científica e bases de dados |
-| Lara Falcão | _preencher_ | Conteúdo, linguagem e glossário |
-| Fernanda Goveia | _preencher_ | Acessibilidade e testes |
+| Jessica Caporal | 2026215297 | Curadoria científica e bases de dados |
+| Lara Falcão | 2026201130 | Conteúdo, linguagem e glossário |
+| Fernanda Gouveia | 2026201367 | Acessibilidade e testes |
 | Yan Dias | 2025112818 | Modelagem 3D e animação |
 | João Rossoni | 2025112836 | Desenvolvimento, integração e identidade visual |
 
